@@ -1,11 +1,11 @@
 ## Index
 
-* [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/#manifest-format)
-  * [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#conditions)
-* [Extended Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/#extended-manifest-format)
-  * [Extended Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#extended-conditions)
-* [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#example-conditions)
-* [Table Reference Guide](https://github.com/erikberglund/ProfileManifests/wiki/#table-reference-guide)
+* [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#manifest-format)
+  * [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions)
+* [Extended Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#extended-manifest-format)
+  * [Extended Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#extended-conditions)
+* [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#example-conditions)
+* [Table Reference Guide](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#table-reference-guide)
 
 ## Manifest Format
 
@@ -15,11 +15,11 @@ The following keys from the Preference Manifest format are used for the payload 
 
 | Key                    | Type             | Payload | Key  | Description |
 |------------------------|------------------|---------|------|-------------|
-|`pfm_conditionals`      |Array of Dictionaries|False|True|Indicates the conditions whether this key should be required.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#conditions).|
+|`pfm_conditionals`      |Array of Dictionaries|False|True|Indicates the conditions whether this key should be required.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions).|
 |`pfm_default`           |Any|False|True|The key's default value.<br>**Important**: Must be the same type as the key's `pfm_type`.|
 |`pfm_description`       |String|Required|True|Description of the key or payload.|
 |`pfm_domain`            |String|Required|False|Domain of the payload, will be set as the `PayloadType`.|
-|`pfm_exclude`           |Array of Dictionaries|False|True|Indicates the conditions whether this key should be included in the payload.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#conditions).|
+|`pfm_exclude`           |Array of Dictionaries|False|True|Indicates the conditions whether this key should be included in the payload.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions).|
 |`pfm_format`            |String|False|True|A regular expression that the value must match.|
 |`pfm_format_version`    |Integer|Required|False|The preference manifest format version.|
 |`pfm_name`              |String|False|Require|The name of the key.|
@@ -56,7 +56,7 @@ The `pfm_target_conditions` key must contain an array of dictionaries with the f
 |`pfm_range_list`        |Array of Any|False|Evaluates whether the target key value matches the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
 |`pfm_target`            |String|True|The target key to evaluate. For nested keys the key names can be separated by a dot "."|
 
-For examples, see: [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/#example-conditions)
+For examples, see: [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#example-conditions)
 
 ## Extended Manifest Format
 
