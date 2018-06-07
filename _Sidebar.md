@@ -1,1 +1,1 @@
-* [Manifest Format]()
+* [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format)
