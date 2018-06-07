@@ -1,0 +1,202 @@
+## Index
+
+* [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/_new#manifest-format)
+  * [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#conditions)
+* [Extended Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/_new#extended-manifest-format)
+  * [Extended Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#extended-conditions)
+* [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#example-conditions)
+* [Table Reference Guide](https://github.com/erikberglund/ProfileManifests/wiki/_new#table-reference-guide)
+
+## Manifest Format
+
+The payload manifest files are using Apple's [Preference Manifest](https://developer.apple.com/library/archive/documentation/MacOSXServer/Conceptual/Preference_Manifest_Files) format to describe the payloads and their keys.
+
+The following keys from the Preference Manifest format are used for the payload manifest files.
+
+| Key                    | Type             | Payload | Key  | Description |
+|------------------------|------------------|---------|------|-------------|
+|`pfm_conditionals`      |Array of Dictionaries|False|True|Indicates the conditions whether this key should be required.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#conditions).|
+|`pfm_default`           |Any|False|True|The key's default value.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_description`       |String|Required|True|Description of the key or payload.|
+|`pfm_domain`            |String|Required|False|Domain of the payload, will be set as the `PayloadType`.|
+|`pfm_exclude`           |Array of Dictionaries|False|True|Indicates the conditions whether this key should be included in the payload.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#conditions).|
+|`pfm_format`            |String|False|True|A regular expression that the value must match.|
+|`pfm_format_version`    |Integer|Required|False|The preference manifest format version.|
+|`pfm_name`              |String|False|Require|The name of the key.|
+|`pfm_repetition_max`    |Integer|False|True|The maximum number of items allowed in an array.|
+|`pfm_repetition_min`    |Integer|False|True|The minimum number of items allowed in an array.|
+|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`push` = The key is only required when installed via an MDM.|
+|`pfm_required`          |Boolean|False|True|Indicates whether this key is required to be present in the payload. If set to `true` it's equal to `pfm_require=always`.|
+|`pfm_range_list`        |Array of Any|False|True|An array of legal values for this key.<br>**Important**: The array must be the same type as the key's `pfm_type`.|
+|`pmf_range_max`         |Integer or Float|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_range_min`         |Integer or Float|False|True|The minimum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_subkeys`           |Array of Dictionaries|True|True|This key describes keys nested under the current key.|
+|`pfm_targets`           |Array of Strings|True|True|The scope where the key or payload is valid.<br><br>Supported values:<br><li>`user`<br><li>`user-managed`<br><li>`system`<br><li>`system-managed`. <br><br>Default value is: `user`.|
+|`pmf_title`             |String|Required|True|The title of the key or payload.|
+|`pfm_type`              |String|False|Required|The data type of the value for this key.|
+|`pfm_version`           |Integer|True|False|Version of the manifest file.|
+
+### Conditions
+
+The `pfm_conditionals` key must contain a dictionary the following key-value pairs:
+
+| Key                    | Type             | Required | Description |
+|------------------------|------------------|----------|-------------|
+|`pfm_target_conditions` |Array of Dictionaries|True|Specifies conditions that this key has a dependency with.|
+|`pfm_require`           |String|False|Specifies how the key will be required if the conditions are met. Supported values are: `always` or `push`.|
+
+The `pfm_target_conditions` key must contain an array of dictionaries with the following key-value pairs:
+
+| Key                    | Type             | Required | Description |
+|------------------------|------------------|----------|-------------|
+|`pfm_contains_any`      |Array of Any|False|Evaluates whether the target key value is set to any value from this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
+|`pfm_n_contains_any`    |Array of Any|False|Evaluates whether the target key value is NOT set to any value from this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
+|`pfm_n_range_list`      |Array of Any|False|Evaluates whether the target key value does NOT match the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
+|`pfm_present`           |String|False|Evaluates whether the target key exists in the exported payload.|
+|`pfm_range_list`        |Array of Any|False|Evaluates whether the target key value matches the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
+|`pfm_target`            |String|True|The target key to evaluate. For nested keys the key names can be separated by a dot "."|
+
+For examples, see: [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/_new#example-conditions)
+
+## Extended Manifest Format
+
+The following keys are used to extend the manifest format to describe settings and situations not covered by the original set of keys.
+
+| Key                    | Type             | Payload | Key  | Description |
+|------------------------|------------------|---------|------|-------------|
+|`pfm_allowed_file_types`|Array of Strings|False|True|File extensions or UTIs allowed when using a file as value for a `Data` key.|
+|`pfm_app_deprecated`  |String|False|True|Version of the Application that started deprecating the key or payload.|
+|`pfm_app_max`         |String|False|True|Version of the Application that stopped supporting the key or payload.|
+|`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.|
+|`pfm_app_url`         |String|True|False|URL to the Application homepage.|
+|`pfm_documentation`   |String|True|True|URL to additional documentation for the key or payload.|
+|`pfm_enabled`         |Boolean|False|True|If the key should be included in the payload content by default.|
+|`pfm_hidden`          |Boolean|False|True|If the key should be hidden from the user by default.|
+|`pfm_interaction`     |String|Required|False|How payload settings will interact when multiple payloads of the same type are installed on a device. Supported values are: `combined` or `exclusive`. [Apple Documentation](https://help.apple.com/deployment/mdm/#/mdm5370d089)|
+|`pfm_ios_deprecated`   |String|True|True|Version of iOS that started deprecating the key or payload.|
+|`pfm_ios_max`          |String|True|True|Version of iOS that stopped supporting the key or payload.|
+|`pfm_ios_min`          |String|True|True|Version of iOS that started supporting the key or payload.|
+|`pfm_macos_deprecated` |String|True|True|Version of macOS that started deprecating the key or payload.|
+|`pfm_macos_max`        |String|True|True|Version of macOS that stopped supporting the key or payload.|
+|`pfm_macos_min`        |String|True|True|Version of macOS that started supporting the key or payload.|
+|`pfm_n_platforms`      |Array of Strings|False|True|Platforms that don't support the key or payload.|
+|`pfm_platforms`        |Array of Strings|Required|True|Platforms that support the key or payload.|
+|`pfm_range_list_titles`|Array of Strings|False|True|Titles matching the values in the `pfm_range_list` key.<br><br>**Important**: If this key is used together with `pfm_range_list` it must contain equal number of items.<br><br>_ProfileCreator_: This key can be used to show a radio button to represent a boolean value if the following is true:<br><br><li>The key `pfm_type` is set to `boolean`<br><li>No `pfm_range_list` is set.<br><li>This key contains exactly 2 values.|
+|`pfm_segments`         |Dictionary|False|True|_ProfileCreator_: This key can be used show a segmented control.<br><br><li> The keys in the dictionary will be set as the segment titles.<br><li> The value is an array of strings where each string is the KeyPath for each key to show under the selected segment.|
+|`pfm_sensitive`        |Boolean|False|True|Indication that the value for this key might be sensitive and that encrypting the profile might be neccessary to protect the value.|
+|`pfm_supervised`       |Boolean|True|True|Requires the device to be supervised for this key or payload to work. <br>_Note: Supervision is not available on macOS, see `pfm_user_approved`_.|
+|`pfm_type_input`       |String|False|True|_ProfileCreator_: The data type of the input value for this key. <br><br>This is used when it makes sense for the user to input another value type than the `pfm_type` specifies. [Example](https://github.com/erikberglund/ProfileManifests/blob/2bb13dec076acde0387b7a781704f6eac8894bfc/AppleManifests/com.apple.security.scep.plist#L269-L280). <br><br>See also: `pfm_value_processor`.|
+|`pfm_tvos_deprecated`  |String|True|True|Version of tvOS that started deprecating the key or payload.|
+|`pfm_tvos_max`         |String|True|True|Version of tvOS that stopped supporting the key or payload.|
+|`pfm_tvos_min`         |String|True|True|Version of tvOS that started supporting the key or payload.|
+|`pfm_unique`           |Boolean|Required|False|Indicates if multiple payloads of this type can be installed on a device.|
+|`pfm_user_approved`    |Boolean|True|True|Requires the device to be user approved, or enrolled using DEP for this key or payload to work.|
+|`pfm_value_inverted`   |Boolean|False|True|Only available for `pfm_type`: `boolean`.<br><br>Indicates that the user entered value should be inverted. <br><br>This key is used when the `pfm_title` or `pfm_description` is worded in such a way that the value must be inverted to work as expected for the key.|
+|`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.|
+|`pfm_value_processor`|String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
+|`pfm_value_unit`|String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
+
+### Extended Conditions
+
+The `pfm_target_conditions` array of dictionaries is extended with the following key-value pairs:
+
+| Key                    | Type             | Required | Description |
+|------------------------|------------------|----------|-------------|
+|`pfm_domain`            |String|False|The domain for the target key to evaluate. If not set, the payload domain  is used.|
+|`pfm_n_present`         |Boolean|False|FIXME: This will be removed as present can be false.Evaluates whether the target key does NOT exists in the exported payload.|
+
+## Example Conditions
+
+1. This condition sets the key to always be required when exported for macOS.
+
+```xml
+<key>pfm_conditionals</key>
+<array>
+    <dict>
+        <key>pfm_require</key>
+        <string>always</string>
+        <key>pfm_target_conditions</key>
+        <array>
+            <dict>
+                <key>pfm_platforms</key>
+                <array>
+                    <string>macOS</string>
+                </array>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
+
+2. This condition sets the key to be required when delivered by an mdm when the key `VPNType` has value: `VPN`.
+
+```xml
+<key>pfm_conditionals</key>
+<array>
+    <dict>
+        <key>pfm_require</key>
+        <string>push</string>
+        <key>pfm_target_conditions</key>
+        <array>
+            <dict>
+                <key>pfm_target</key>
+                <string>VPNType</string>
+                <key>pfm_range_list</key>
+                <array>
+                    <string>VPN</string>
+                </array>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
+
+3. This condition sets the key to always be required when the key `BurnSupport` of domain `com.apple.DiscRecording` has value: `off` or `authenticate `.
+
+```xml
+<key>pfm_conditionals</key>
+<array>
+    <dict>
+        <key>pfm_require</key>
+        <string>always</string>
+        <key>pfm_target_conditions</key>
+        <array>
+            <dict>
+                <key>pfm_domain</key>
+                <string>com.apple.DiscRecording</string>
+                <key>pfm_target</key>
+                <string>BurnSupport</string>
+                <key>pfm_contains_any</key>
+                <array>
+                    <string>off</string>
+                    <string>authenticate</string>
+                </array>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
+
+## Table Reference Guide
+
+This is a description of the table columns in the manifest format tables.
+
+  **Key**  
+  String used as key in the manifest.
+
+  **Type**  
+  Value type for the key.
+
+  **Payload**  
+  If the key is supported on the payload level.   
+
+    False    Not supported at the payload level.  
+    True     Supported at the payload level.  
+    Required Required at the payload level.
+
+  **Key**  
+  If the key is supported on the key level.
+
+    False    Not supported at the key level.  
+    True     Supported at the key level.  
+    Required Required at the key level.
