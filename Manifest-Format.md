@@ -103,7 +103,6 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 | Key                    | Type             | Required | Description |
 |------------------------|------------------|----------|-------------|
 |`pfm_domain`            |String|False|The domain for the target key to evaluate. If not set, the payload domain  is used.|
-|`pfm_n_present`         |Boolean|False|FIXME: This will be removed as present can be false.Evaluates whether the target key does NOT exists in the exported payload.|
 
 ## Example Conditions
 
