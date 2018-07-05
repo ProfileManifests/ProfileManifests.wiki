@@ -72,7 +72,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values are: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
 |`pfm_documentation`   |String|True|True|URL to additional documentation for the key or payload.|
 |`pfm_enabled`         |Boolean|False|True|If the key should be included in the payload content by default.|
-|`pfm_hidden`          |Boolean|False|True|If the key should be hidden from the user by default.|
+|`pfm_hidden`          |String|False|True|If the key or container should be hidden from the user by default.<br>Supported values are: `all` or `container`|
 |`pfm_interaction`     |String|Required|False|How payload settings will interact when multiple payloads of the same type are installed on a device. Supported values are: `combined` or `exclusive`. [Apple Documentation](https://help.apple.com/deployment/mdm/#/mdm5370d089)|
 |`pfm_ios_deprecated`   |String|True|True|Version of iOS that started deprecating the key or payload.|
 |`pfm_ios_max`          |String|True|True|Version of iOS that stopped supporting the key or payload.|
