@@ -77,6 +77,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_ios_deprecated`   |String|True|True|Version of iOS that started deprecating the key or payload.|
 |`pfm_ios_max`          |String|True|True|Version of iOS that stopped supporting the key or payload.|
 |`pfm_ios_min`          |String|True|True|Version of iOS that started supporting the key or payload.|
+|`pfm_last_modified`    |Date|True|False|Date the manifest was last modified.|
 |`pfm_macos_deprecated` |String|True|True|Version of macOS that started deprecating the key or payload.|
 |`pfm_macos_max`        |String|True|True|Version of macOS that stopped supporting the key or payload.|
 |`pfm_macos_min`        |String|True|True|Version of macOS that started supporting the key or payload.|
