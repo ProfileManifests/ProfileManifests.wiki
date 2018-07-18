@@ -15,11 +15,37 @@ The settings at this level are individual dictionaries for each preference avail
 
 The key level includes all settings in the array `pfm_subkeys` that must exist at the root of the manifest.
 
-### Available Keys
+### Key Reference
 
-All available keys used to configure manifests can be found on the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page.
+All available keys used to configure payload manifests are described on the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page.
 
-### Manifest Template
+# Creating a manifest
 
-To create a manifest for a domain you should start by downloading the [Manifest Template]() that includes all required keys for a valid manifest.
+### 1. Download Manifest Template
 
+Start by downloading the [Manifest Template]() that includes all required keys for a minimum valid manifest.
+
+Name your manifest with the domain you are working with and place it in the folder:
+
+```shell
+~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications
+```
+
+### 2. Editing the manifest root
+
+Open the manifest in your favorite text editor, preferably with support for XML highlighting like [TextMate](https://macromates.com), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
+
+The root of the manifest means all keys contained within the first `<dict>` tag.
+
+The following keys are **required** at the root of the manifest for it to be loaded by the framework:
+
+| Key                 | Type    | Description |
+|---------------------|---------|-------------|
+| pfm_description     | String  ||
+| pfm_domain          | String  ||
+| pfm_version         | Integer ||
+| pfm_format_version  | Integer ||
+| pfm_last_modified   | Date    ||
+| pfm_title           | String  ||
+| pfm_unique          | Boolean ||
+| pfm_subkeys         | Array   ||
