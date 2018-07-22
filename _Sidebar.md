@@ -5,3 +5,4 @@
 
 ### Reference
 * [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format)
+* [Manifest Format Versions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions)
