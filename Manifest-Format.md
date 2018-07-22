@@ -25,7 +25,7 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_name`              |String|False|Require|The name of the key.|
 |`pfm_repetition_max`    |Integer|False|True|The maximum number of items allowed in an array.|
 |`pfm_repetition_min`    |Integer|False|True|The minimum number of items allowed in an array.|
-|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary.<br><li>`push` = The key is only required when installed via an MDM.|
+|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary. (2)<br><li>`push` = The key is only required when installed via an MDM.|
 |`pfm_required`          |Boolean|False|True|Indicates whether this key is required to be present in the payload. If set to `true` it's equal to `pfm_require=always`.|
 |`pfm_range_list`        |Array of Any|False|True|An array of legal values for this key.<br>**Important**: The array must be the same type as the key's `pfm_type`.|
 |`pmf_range_max`         |Integer or Float|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
