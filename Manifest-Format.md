@@ -25,7 +25,7 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_name`              |String|False|Require|The name of the key.|
 |`pfm_repetition_max`    |Integer|False|True|The maximum number of items allowed in an array.|
 |`pfm_repetition_min`    |Integer|False|True|The minimum number of items allowed in an array.|
-|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`push` = The key is only required when installed via an MDM.|
+|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary.<br><li>`push` = The key is only required when installed via an MDM.|
 |`pfm_required`          |Boolean|False|True|Indicates whether this key is required to be present in the payload. If set to `true` it's equal to `pfm_require=always`.|
 |`pfm_range_list`        |Array of Any|False|True|An array of legal values for this key.<br>**Important**: The array must be the same type as the key's `pfm_type`.|
 |`pmf_range_max`         |Integer or Float|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
@@ -54,7 +54,7 @@ The `pfm_target_conditions` key must contain an array of dictionaries with the f
 |`pfm_n_range_list`      |Array of Any|False|Evaluates whether the target key value does NOT match the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
 |`pfm_present`           |String|False|Evaluates whether the target key exists in the exported payload.|
 |`pfm_range_list`        |Array of Any|False|Evaluates whether the target key value matches the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
-|`pfm_target`            |String|True|The target key to evaluate. For nested keys the key names can be separated by a dot "."|
+|`pfm_target`            |String|True|The target key to evaluate. For nested keys, the key names can be separated by a dot "."|
 
 For examples, see: [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#example-conditions)
 
@@ -105,7 +105,7 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 
 | Key                    | Type             | Required | Description |
 |------------------------|------------------|----------|-------------|
-|`pfm_domain`            |String|False|The domain for the target key to evaluate. If not set, the payload domain  is used.|
+|`pfm_domain`            |String|False|The domain for the target key to evaluate. If not set, the payload domain is used.|
 
 ## Example Conditions
 
@@ -130,7 +130,7 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 </array>
 ```
 
-2. This condition sets the key to be required when delivered by an mdm when the key `VPNType` has value: `VPN`.
+2. This condition sets the key to be required when delivered by an MDM when the key `VPNType` has value: `VPN`.
 
 ```xml
 <key>pfm_conditionals</key>
@@ -153,7 +153,7 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 </array>
 ```
 
-3. This condition sets the key to always be required when the key `BurnSupport` of domain `com.apple.DiscRecording` has value: `off` or `authenticate `.
+3. This condition sets the key always to be required when the key `BurnSupport` of domain `com.apple.DiscRecording` has value: `off` or `authenticate `.
 
 ```xml
 <key>pfm_conditionals</key>
@@ -184,7 +184,7 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 This is a description of the table columns in the manifest format tables.
 
   **Key**  
-  String used as key in the manifest.
+  String used as the key in the manifest.
 
   **Type**  
   Value type for the key.
