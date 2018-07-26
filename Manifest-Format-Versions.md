@@ -28,3 +28,6 @@ This is the base version.
 
 * `pfm_require` - `always-nested`  
  The key is always required even if it is in a nested dictionary.
+
+* `pfm_interaction`- `undefined`
+ When the interaction is not known or not defined.
