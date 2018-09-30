@@ -84,6 +84,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_macos_deprecated` |String|True|True|Version of macOS that started deprecating the key or payload.|
 |`pfm_macos_max`        |String|True|True|Version of macOS that stopped supporting the key or payload.|
 |`pfm_macos_min`        |String|True|True|Version of macOS that started supporting the key or payload.|
+|`pfm_note`             |String|True|True|A note to emphasize or bring something specific to the user's attention about the key.|
 |`pfm_n_platforms`      |Array of Strings|False|True|Platforms that don't support the key or payload.|
 |`pfm_platforms`        |Array of Strings|Required|True|Platforms that support the key or payload.|
 |`pfm_range_list_titles`|Array of Strings|False|True|Titles matching the values in the `pfm_range_list` key.<br><br>**Important**: If this key is used together with `pfm_range_list` it must contain equal number of items.<br><br>_ProfileCreator_: This key can be used to show a radio button to represent a boolean value if the following is true:<br><br><li>The key `pfm_type` is set to `boolean`<br><li>No `pfm_range_list` is set.<br><li>This key contains exactly 2 values.|
