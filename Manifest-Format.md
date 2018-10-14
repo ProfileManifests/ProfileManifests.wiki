@@ -72,7 +72,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values are: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
 |`pfm_description_extended`|String|False|True|An extended and more descriptive text used to for example clarify ambiguous behaviour or add more context.|
 |`pfm_description_reference`|String|False|True|The exact description string from the documentation.|
-|`pfm_documentation`   |String|True|True|URL to additional documentation for the key or payload.|
+|`pfm_documentation_url` |String|True|True|URL to additional documentation for the key or payload.|
 |`pfm_enabled`         |Boolean|False|True|If the key should be included in the payload content by default.|
 |`pfm_hidden`          |String|False|True|If the key or container should be hidden from the user by default.<br>Supported values are: `all` or `container`|
 |`pfm_icon`            |Data|True|False|Bsse64 encoded data of an image resource that is 64x64 pixels.|
