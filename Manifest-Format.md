@@ -98,6 +98,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_tvos_min`         |String|True|True|Version of tvOS that started supporting the key or payload.|
 |`pfm_unique`           |Boolean|Required|False|Indicates if multiple payloads of this type can be installed on a device.|
 |`pfm_user_approved`    |Boolean|True|True|Requires the device to be user approved, or enrolled using DEP for this key or payload to work.|
+|`pfm_value_copy`    |String|False|True|KeyPath to another key which value to copy as the value for this key.<br><br>_ProfileCreator_: This will disable user input for this key.|
 |`pfm_value_inverted`   |Boolean|False|True|Only available for `pfm_type`: `boolean`.<br><br>Indicates that the user entered value should be inverted. <br><br>This key is used when the `pfm_title` or `pfm_description` is worded in such a way that the value must be inverted to work as expected for the key.|
 |`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.|
 |`pfm_value_processor`|String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
