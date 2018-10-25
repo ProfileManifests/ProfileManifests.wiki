@@ -55,6 +55,7 @@ The `pfm_target_conditions` key must contain an array of dictionaries with the f
 |`pfm_present`           |String|False|Evaluates whether the target key exists in the exported payload.|
 |`pfm_range_list`        |Array of Any|False|Evaluates whether the target key value matches the value of this key.<br>**Important**: The array must be the same type as the target key's `pfm_type`.|
 |`pfm_target`            |String|True|The target key to evaluate. For nested keys, the key names can be separated by a dot "."|
+|`pfm_value_empty`       |String|True|Evaluates whether the target key has an empty value in the exported payload.|
 
 For examples, see: [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#example-conditions)
 
