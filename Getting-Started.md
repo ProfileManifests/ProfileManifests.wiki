@@ -47,7 +47,7 @@ Verify that you see a menu item called "Developer" in the menu bar that contains
 2. Create a new Profile.
 3. Click the Application manifests icon in the manifest library.
 
-Verify that you see a payload without an icon called "Default Manifest Applications".
+Verify that you see a payload without an icon called "Example Application".
 
 ### 4. Edit the manifest root keys
 
