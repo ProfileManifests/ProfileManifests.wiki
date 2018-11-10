@@ -7,6 +7,8 @@ As new keys or values are introduced in the manifest format, the `pfm_format_ver
 
 * [Format Version: 1](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-1)
 * [Format Version: 2](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-2)
+* [Format Version: 3](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-3)
+* [Format Version: 4](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-4)
 
 # Format Versions
 
