@@ -65,3 +65,6 @@ This is the base version.
 
 * `pfm_value_empty`   
  Evaluates whether the target key has an empty value in the exported payload.
+
+* `pfm_excluded`   
+ If the key should be excluded from the exported payload.
