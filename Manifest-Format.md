@@ -34,7 +34,7 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_targets`           |Array of Strings|True|True|The scope where the key or payload is valid.<br><br>Supported values:<br><li>`user`<br><li>`user-managed`<br><li>`system`<br><li>`system-managed`. <br><br>Default value is: `user`.|
 |`pmf_title`             |String|Required|True|The title of the key or payload.|
 |`pfm_type`              |String|False|Required|The data type of the value for this key.|
-|`pfm_version`           |Integer|True|False|Version of the manifest file.|
+|`pfm_version`           |Integer|Required|False|Version of the manifest file.|
 
 ### Conditions
 
