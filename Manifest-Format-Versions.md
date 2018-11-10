@@ -18,7 +18,7 @@ This is the base version.
 
 ## Format Version: 2
 
-#### New Keys
+**New Keys**
 
 * `pfm_value_info_processor`  
  Name of the value info processor to use when displaying the information for a `Data` value.
@@ -26,7 +26,7 @@ This is the base version.
 * `pfm_value_import_processor`  
  Name of the value import processor to use when converting an item dropped on the cellview to valid settings.
 
-#### New Values
+**New Values**
 
 * `pfm_require` - `always-nested`  
  The key is always required even if it is in a nested dictionary.
@@ -36,7 +36,7 @@ This is the base version.
 
 ## Format Version: 3
 
-#### New Keys
+**New Keys**
 
 * `pfm_description_extended`  
  An extended more descriptive text used for example to clarify ambiguous behaviour or add more context.
@@ -47,18 +47,15 @@ This is the base version.
 * `pfm_note`   
  A note to emphasize or bring something specific to the user's attention about the key.
 
-#### Renamed Keys
+**Renamed Keys**
 
 * `pfm_documentation_url`   
  Was previously: `pfm_documentation`
 
-#### New Values
-
-_None_
 
 ## Format Version: 4
 
-#### New Keys
+**New Keys**
 
 * `pfm_default_copy`  
  Keypath to another key which value to copy as the default for this key.
