@@ -27,7 +27,7 @@ Start by downloading the manifest template that includes all required keys for a
 
 [Manifest Template Link](https://github.com/erikberglund/ProfileManifests/blob/master/ManifestExamples/com.github.profilecreator.exampleApplication.plist)
 
-Name your manifest with the domain you are working with and place it in the folder:
+Name your manifest with the domain you are working with and place it in this folder:
 
 ```shell
 ~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications
