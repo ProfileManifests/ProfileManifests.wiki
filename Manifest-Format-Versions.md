@@ -62,3 +62,6 @@ _None_
 
 * `pfm_value_copy`  
  KeyPath to another key which value to copy as the value for this key.
+
+* `pfm_value_empty`   
+ Evaluates whether the target key has an empty value in the exported payload.
