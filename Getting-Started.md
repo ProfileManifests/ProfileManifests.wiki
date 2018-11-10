@@ -80,7 +80,7 @@ Once you have edited your information in the manifest root you should configure 
 
 The lines you should update are marked with the comment `<!-- CHANGE THIS VALUE -->`
 
-The following keys must also be included, but you should **NOT** modify them in the manifest template.
+The following keys must also be included, but you should **NOT** modify them:
 
 * `PayloadUUID`
 * `PayloadVersion`
