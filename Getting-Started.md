@@ -11,7 +11,7 @@ The settings at this level define things like the preference domain, payload tit
 ### Key Level
 At the key level you configure the individual preference keys available for the domain.
 
-Each preference key is defined in a dictionary where it must set the key name, type and then all other settings to make it easier for the user to enter a correct value like a title, description, limit available values available etc.
+Each preference key is defined in a dictionary where it must set the key name, type and then all other settings to make it easier for the user to enter a correct value like a title, description, limit available values etc.
 
 The key level are all settings in the array `pfm_subkeys` that must exist at the root of the manifest.
 
