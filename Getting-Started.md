@@ -86,7 +86,9 @@ The following keys must also be included, but you should **NOT** modify them in 
 
 Below the comment `<!-- *..* APPLICATION KEYS *..* -->` is where you should put every key this manifest domain can configure.
 
-In the manifest template you downloaded there are a number of example keys to show how to configure different value types and settings that you should remove in your final manifest, but you can use as a base to understand how to configure the keys you want.
+In the manifest template you downloaded there are a number of example keys to show how to configure different value types and settings.
+
+You should remove all example keys in your final manifest, but during the development you can use them as a base to understand how to configure the keys you want.
 
 ### 6. Development Cycle
 
