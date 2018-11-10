@@ -41,10 +41,10 @@ The following keys are **required** at the root of the manifest for it to be loa
 
 * `pfm_description`
 * `pfm_domain`
-* `pfm_version`
 * `pfm_format_version`
 * `pfm_last_modified`
+* `pfm_targets`
 * `pfm_title`
 * `pfm_unique`
+* `pfm_version`
 * `pfm_subkeys`
-
