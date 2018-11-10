@@ -68,6 +68,7 @@ The following keys are **required** at the root of the manifest for it to be loa
 
 You can read more about each key on the [manifest format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page, or in the comments in the manifest template.
 
+Update each key with the values for your payload, following the comments in the manifest template.
 
 ### 5. Edit the required manifest subkeys
 
