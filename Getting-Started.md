@@ -39,14 +39,12 @@ The root of the manifest means all keys contained within the first `<dict>` tag.
 
 The following keys are **required** at the root of the manifest for it to be loaded by the framework:
 
-| Key                  | Type    | Description |
-|----------------------|---------|-------------|
-| `pfm_description`    | String  ||
-| `pfm_domain`         | String  ||
-| `pfm_version`        | Integer ||
-| `pfm_format_version` | Integer ||
-| `pfm_last_modified`  | Date    ||
-| `pfm_title`          | String  ||
-| `pfm_unique`         | Boolean ||
-| `pfm_subkeys`        | Array   ||
+* `pfm_description`
+* `pfm_domain`
+* `pfm_version`
+* `pfm_format_version`
+* `pfm_last_modified`
+* `pfm_title`
+* `pfm_unique`
+* `pfm_subkeys`
 
