@@ -31,11 +31,27 @@ Name your manifest with the domain you are working with and place it in the fold
 ~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications
 ```
 
+### 2. Enable the Developer Menu
+
+1. Launch ProfileCreator.
+2. Open Preferences.  
+3. Click _Advanced_ and enable "Show Developer menu in menu bar".
+
+Verify that you see a menu item called "Developer" in the menu bar that contains the menu item: "Reload Payload Manifest".
+
+### 3. Verify that the manifest template shows up in ProfileCreator
+
+1. Launch ProfileCreator.
+2. Create a new Profile.
+3. Click the Application manifests icon in the manifest library.
+
+Verify that you see a payload without an icon called "Default Manifest Applications".
+
 ### 2. Edit the manifest root keys
 
 Open the manifest in your favorite text editor, preferably with support for XML highlighting like [TextMate](https://macromates.com), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
 
-The root of the manifest means all keys contained within the first `<dict>` tag. (Everyting outside the first `pfm_subkeys` key.)
+The root of the manifest means all keys contained within the first `<dict>` tag except the `pfm_subkeys` key.
 
 The following keys are **required** at the root of the manifest for it to be loaded by the framework:
 
@@ -47,3 +63,30 @@ The following keys are **required** at the root of the manifest for it to be loa
 * `pfm_unique`
 * `pfm_version`
 * `pfm_subkeys`
+
+You can read more about each key on the [manifest format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page, or in the comments in the manifest template.
+
+
+### 3. Edit the required manifest subkeys
+
+Once you have edited your information in the manifest root you should configure the **default values** of the following required manifest subkeys:
+
+* `PayloadDescription`
+* `PayloadDisplayName`
+* `PayloadIdentifier`
+* `PayloadType`
+
+The lines you should update are marked with the comment `<!-- CHANGE THIS VALUE -->`
+
+The following keys must also be included, but you should **NOT** modify them in the manifest template.
+
+* `PayloadUUID`
+* `PayloadVersion`
+* `PayloadOrganization`
+
+Below the comment `<!-- *..* APPLICATION KEYS *..* -->` is where you should put every key this manifest domain can configure.
+
+In the manifest template you downloaded there are a number of example keys to show how to configure different value types and settings that you should remove in your final manifest, but you can use as a base to understand how to configure the keys you want.
+
+### 4. Development Cycle
+
