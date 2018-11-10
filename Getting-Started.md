@@ -23,7 +23,9 @@ All available keys used to configure payload manifests are described on the [Man
 
 ### 1. Download the manifest template
 
-Start by downloading the manifest [template](https://github.com/erikberglund/ProfileManifests/blob/master/ManifestExamples/com.github.profilecreator.exampleApplication.plist) that includes all required keys for a valid manifest.
+Start by downloading the manifest template that includes all required keys for a valid manifest.
+
+[Manifest Template](https://github.com/erikberglund/ProfileManifests/blob/master/ManifestExamples/com.github.profilecreator.exampleApplication.plist)
 
 Name your manifest with the domain you are working with and place it in the folder:
 
