@@ -41,6 +41,9 @@ This is the base version.
 * `pfm_description_extended`  
  An extended more descriptive text used for example to clarify ambiguous behaviour or add more context.
 
+* `pfm_description_reference`   
+ The exact description string from the profile documentation.
+
 * `pfm_note`   
  A note to emphasize or bring something specific to the user's attention about the key.
 
