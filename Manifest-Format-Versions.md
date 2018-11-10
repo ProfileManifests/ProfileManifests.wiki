@@ -59,3 +59,6 @@ _None_
 
 * `pfm_default_copy`
  Keypath to another key which value to copy as the default for this key.
+
+* `pfm_value_copy`
+ KeyPath to another key which value to copy as the value for this key.
