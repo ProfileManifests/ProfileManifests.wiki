@@ -47,7 +47,7 @@ Verify that you see a menu item called "Developer" in the menu bar that contains
 
 Verify that you see a payload without an icon called "Default Manifest Applications".
 
-### 2. Edit the manifest root keys
+### 4. Edit the manifest root keys
 
 Open the manifest in your favorite text editor, preferably with support for XML highlighting like [TextMate](https://macromates.com), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
 
@@ -67,7 +67,7 @@ The following keys are **required** at the root of the manifest for it to be loa
 You can read more about each key on the [manifest format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page, or in the comments in the manifest template.
 
 
-### 3. Edit the required manifest subkeys
+### 5. Edit the required manifest subkeys
 
 Once you have edited your information in the manifest root you should configure the **default values** of the following required manifest subkeys:
 
@@ -88,5 +88,14 @@ Below the comment `<!-- *..* APPLICATION KEYS *..* -->` is where you should put 
 
 In the manifest template you downloaded there are a number of example keys to show how to configure different value types and settings that you should remove in your final manifest, but you can use as a base to understand how to configure the keys you want.
 
-### 4. Development Cycle
+### 6. Development Cycle
 
+Whenever you make changes to the manifest plist, you can use the developer menu you enabled to reload the manifests to show your changes.
+
+Use that to quickly test and verify the changes you made so the application displayed each key the way you intended.
+
+The developer menu also holds another menu item called "Show Payload Manifest" that will show you the current XML it is using for the selected payload.
+
+That can be used to verify your changes made it to the app, or if you want to look at how a key in another payload was defined.
+
+How to create more complex rules and nested keys is not covered in this getting started guide. That will be added later to the wiki.
