@@ -41,12 +41,12 @@ This is the base version.
 * `pfm_description_extended`  
  An extended more descriptive text used for example to clarify ambiguous behaviour or add more context.
 
-* `pfm_note`
+* `pfm_note`   
  A note to emphasize or bring something specific to the user's attention about the key.
 
 #### Renamed Keys
 
-* `pfm_documentation_url`
+* `pfm_documentation_url`   
  Was previously: `pfm_documentation`
 
 #### New Values
@@ -57,8 +57,8 @@ _None_
 
 #### New Keys
 
-* `pfm_default_copy`
+* `pfm_default_copy`  
  Keypath to another key which value to copy as the default for this key.
 
-* `pfm_value_copy`
+* `pfm_value_copy`  
  KeyPath to another key which value to copy as the value for this key.
