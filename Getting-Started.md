@@ -23,7 +23,7 @@ All available keys used to configure payload manifests are described on the [Man
 
 ### 1. Download the manifest template
 
-Start by downloading the [Manifest Template]() that includes all required keys for a minimum valid manifest.
+Start by downloading the manifest [template]() that includes all required keys for a valid manifest.
 
 Name your manifest with the domain you are working with and place it in the folder:
 
@@ -35,7 +35,7 @@ Name your manifest with the domain you are working with and place it in the fold
 
 Open the manifest in your favorite text editor, preferably with support for XML highlighting like [TextMate](https://macromates.com), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
 
-The root of the manifest means all keys contained within the first `<dict>` tag.
+The root of the manifest means all keys contained within the first `<dict>` tag. (Everyting outside the first `pfm_subkeys` key.)
 
 The following keys are **required** at the root of the manifest for it to be loaded by the framework:
 
