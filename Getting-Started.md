@@ -6,11 +6,10 @@ There are two levels of configuration in a profile manifest:
 * Key Level
 
 ### Root Level
-At the root level in the manifest, you configure the domain itself.  
-The settings at this level define things like the preference domain, title, description, the availability for a specific platform or scope etc.
+The settings at this level define things like the preference domain, payload title and description, the availability for a specific platform or scope etc.
 
 ### Key Level
-At the key level in the manifest, you configure the individual preference keys available for the domain.  
+At the key level you configure the individual preference keys available for the domain.  
 The settings at this level are individual dictionaries for each preference key available for the domain. 
 
 The key level includes all settings in the array `pfm_subkeys` that must exist at the root of the manifest.
