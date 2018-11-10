@@ -31,3 +31,15 @@ This is the base version.
 
 * `pfm_interaction`- `undefined`  
  When the interaction is not known or not defined.
+
+## Format Version: 3
+
+#### New Keys
+
+* ``  
+ Name of the value info processor to use when displaying the information for a `Data` value.
+
+#### New Values
+
+* `` - `always-nested`  
+ The key is always required even if it is in a nested dictionary.
