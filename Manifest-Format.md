@@ -76,6 +76,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_description_reference`|String|False|True|The exact description string from the documentation.|
 |`pfm_documentation_url` |String|True|True|URL to additional documentation for the key or payload.|
 |`pfm_enabled`         |Boolean|False|True|If the key should be included in the payload content by default.|
+|`pfm_excluded`        |Boolean|False|True|If the key should be excluded from the exported payload.|
 |`pfm_hidden`          |String|False|True|If the key or container should be hidden from the user by default.<br>Supported values are: `all` or `container`|
 |`pfm_icon`            |Data|True|False|Bsse64 encoded data of an image resource that is 64x64 pixels.|
 |`pfm_interaction`     |String|Required|False|How payload settings will interact when multiple payloads of the same type are installed on a device. <br>Supported values are:<br><br><li>`combined`<br><li>`exclusive`<br><li>`undefined`<br><br>[Apple Documentation](https://help.apple.com/deployment/mdm/#/mdm5370d089)|
