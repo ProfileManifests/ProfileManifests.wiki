@@ -1,0 +1,1 @@
+_This page only describes the steps required to update the hashes and indexes used by the framework to check for newer versions of a manifest. If you need help creating the manifest itself, start at the [Getting Started]() page._
