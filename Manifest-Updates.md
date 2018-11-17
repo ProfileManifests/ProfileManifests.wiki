@@ -2,4 +2,4 @@ _This page only describes the steps required to update the hashes and indexes us
 
 ## Manifest Keys
 
-The framework will read all files available in its defined locations and add them as available payloads. If multiple files define the same `pfm_domain` at the root level the framework will try to figure out which file is the most current version by using the steps outlined in the [Manifest Collision]() page.
+The framework will read all files available in its defined locations and add them as available payloads. If multiple files define the same `pfm_domain` at the root level the framework will try to figure out which file is the most current version by using the steps outlined in the [Manifest Collision](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Collision) page.
