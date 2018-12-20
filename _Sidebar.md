@@ -9,3 +9,12 @@
 ### Reference
 * [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format)
 * [Manifest Format Versions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions)
+
+### ProfileCreator GUI
+
+* [How manifest settings affect ProfileCreator GUI]()
+   * [TextField](https://github.com/erikberglund/ProfileManifests/wiki/PFC-TextField)
+   * [PopUp Button]()
+   * [Checkbox]()
+   * [Radio Button]()
+   * [TableView]()
