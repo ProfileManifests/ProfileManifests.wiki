@@ -14,7 +14,7 @@
 
 * [How manifest settings affect ProfileCreator GUI]()
    * [TextField](https://github.com/erikberglund/ProfileManifests/wiki/PFC-TextField)
-   * [PopUp Button]()
-   * [Checkbox]()
-   * [Radio Button]()
-   * [TableView]()
+   * [PopUp Button](https://github.com/erikberglund/ProfileManifests/wiki/PFC-PopUp-Button)
+   * [Checkbox](https://github.com/erikberglund/ProfileManifests/wiki/PFC-Checkbox)
+   * [Radio Button](https://github.com/erikberglund/ProfileManifests/wiki/PFC-Radio-Button)
+   * [TableView](https://github.com/erikberglund/ProfileManifests/wiki/PFC-TableView)
