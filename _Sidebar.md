@@ -12,7 +12,7 @@
 
 ### ProfileCreator GUI
 
-* [How manifest settings affect ProfileCreator GUI]()
+* [ProfileCreator GUI Settings]()
    * [TextField](https://github.com/erikberglund/ProfileManifests/wiki/PFC-TextField)
    * [PopUp Button](https://github.com/erikberglund/ProfileManifests/wiki/PFC-PopUp-Button)
    * [Checkbox](https://github.com/erikberglund/ProfileManifests/wiki/PFC-Checkbox)
