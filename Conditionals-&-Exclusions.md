@@ -1,0 +1,1 @@
+You can refer to the `pfm_conditionals` `pfm_exclude` on the [Manifest Format wiki](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format).
