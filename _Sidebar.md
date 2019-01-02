@@ -2,6 +2,8 @@
 
 ### Creating Manifests
 * [Getting Started](https://github.com/erikberglund/ProfileManifests/wiki/Getting-Started)
+* [Conditionals and Exclusions](https://github.com/erikberglund/ProfileManifests/wiki/Conditionals-Exclusions)
+* [User-Provided Key Names](https://github.com/erikberglund/ProfileManifests/wiki/User-Provided-Key-Names)
 
 ### Updating Manifests
 * [Manifest Updates](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Updates)
