@@ -7,7 +7,7 @@ Several [example conditions can be found here](https://github.com/erikberglund/P
 The `pfm_conditionals` and `pfm_exclude` keys allow you to incorporate logical rules with your preferences.  This creates relationships that tie one or more preferences together based on:
 
 * The presence / absence of one or more preferences
-* The desired or undesired value of one or more preferences
+* The desired or undesired value(s) of one or more preferences
 
 ## Conditionals
 
