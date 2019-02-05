@@ -44,7 +44,7 @@ It is possible to allow users to supply both the desired preference key name as 
 </dict>
 ```
 
-You will notice that `KeychainItems` is configured as a `dictionary` with two dictionaries configured within the `pfm_subkeys` key.  The first dictionary has a value of `{{key}}` for the `pfm_name` key while second has a value of `{{value}}` for `pfm_name`.
+You will notice that `KeychainItems` is configured as a `dictionary` with two dictionaries configured within the `pfm_subkeys` key.  The first dictionary has a value of `{{key}}` for the `pfm_name` key while second has a value of `{{value}}` for `pfm_name`.  The `pfm_type` for the `{{key}}` will always be `string`.
 
 This is what produces the UI in ProfileCreator to allow users/admins to provide their own key name(s) and values.
 
