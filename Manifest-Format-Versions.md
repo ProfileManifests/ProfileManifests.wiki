@@ -9,6 +9,7 @@ As new keys or values are introduced in the manifest format, the `pfm_format_ver
 * [Format Version: 2](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-2)
 * [Format Version: 3](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-3)
 * [Format Version: 4](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-4)
+* [Format Version: 5](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-5)
 
 # Format Versions
 
@@ -68,3 +69,10 @@ This is the base version.
 
 * `pfm_excluded`   
  If the key should be excluded from the exported payload.
+
+## Format Version: 5
+
+**New Keys**
+
+* `pfm_subdomain`
+  Unique identifier used to allow a domain to be separated into separate files.
