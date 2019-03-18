@@ -76,3 +76,6 @@ This is the base version.
 
 * `pfm_subdomain`  
   Unique identifier used to allow a domain to be separated into separate files.
+
+* `pfm_date_allow_past`
+  If set to `true` this key will allow the date picker to select dates in the past.
