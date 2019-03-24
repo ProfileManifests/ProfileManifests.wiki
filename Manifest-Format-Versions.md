@@ -79,3 +79,6 @@ This is the base version.
 
 * `pfm_date_allow_past`    
   If set to `true` this key will allow the date picker to select dates in the past.
+
+* `pfm_view`    
+  The view used to present the payload key in the ProfileCreator GUI.
