@@ -108,7 +108,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
 |`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
 |`pfm_value_unit`|String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
-|`pfm_view`|String|False|True|_ProfileCreator_: The view used to represent the payload key.<br><br>These are the supported view override values:<br><br><li>`slider`</li><br>_Note: This key is not needed for most payload keys and should not be included unless you need to change the default view_|
+|`pfm_view`|String|False|True|_ProfileCreator_: The view used to represent the payload key.<br><br>These are the supported view override values:<br><br><li>`slider`</li><br>_Note: This key is not needed for most payload keys and should not be included unless you need to change the default view._|
 
 ### Extended Conditions
 
