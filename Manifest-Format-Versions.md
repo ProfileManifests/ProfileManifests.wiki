@@ -82,3 +82,6 @@ This is the base version.
 
 * `pfm_view`    
   The view used to present the payload key in the ProfileCreator GUI.
+
+* `pfm_value_decimal_places`   
+  Number of decimal places to be used when setting and exporting a `float` value.
