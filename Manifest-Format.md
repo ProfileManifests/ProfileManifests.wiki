@@ -71,6 +71,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.|
 |`pfm_app_url`         |String|True|False|URL to the Application homepage.|
 |`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key.|
+|`pfm_date_allow_past` |Boolean|False|True|_ProfileCreator_: If set to true this key will allow the date picker to select dates in the past.|
 |`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values are: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
 |`pfm_description_extended`|String|False|True|An extended and more descriptive text used to for example clarify ambiguous behaviour or add more context.|
 |`pfm_description_reference`|String|False|True|The exact description string from the documentation.|
