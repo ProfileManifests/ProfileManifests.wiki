@@ -87,7 +87,7 @@ This is the base version.
   Number of decimal places to be used when setting and exporting a `float` value.
 
 * `pfm_range_list_allow_custom_value`   
-  Allow the user to provide custom values for a range list.
+  Allow the user to provide a custom value or select from a range list.
 
 * `pfm_value_unique`   
   Require all values in an array to be unique.
