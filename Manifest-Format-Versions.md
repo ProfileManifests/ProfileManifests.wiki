@@ -86,7 +86,7 @@ This is the base version.
 * `pfm_value_decimal_places`   
   Number of decimal places to be used when setting and exporting a `float` value.
 
-* `pfm_range_list_allow_custom_values`   
+* `pfm_range_list_allow_custom_value`   
   Allow the user to provide custom values for a range list.
 
 * `pfm_value_unique`   
