@@ -91,6 +91,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_note`             |String|True|True|A note to emphasize or bring something specific to the user's attention about the key.|
 |`pfm_n_platforms`      |Array of Strings|False|True|Platforms that don't support the key or payload.|
 |`pfm_platforms`        |Array of Strings|Required|True|Platforms that support the key or payload.|
+|`pfm_range_list_allow_custom_values `|Boolean|False|True|_ProfileCreator:_ Will allow the user to override the values in the `pfm_range_list` with a custom value.|
 |`pfm_range_list_titles`|Array of Strings|False|True|Titles matching the values in the `pfm_range_list` key.<br><br>**Important**: If this key is used together with `pfm_range_list` it must contain equal number of items.<br><br>_ProfileCreator_: This key can be used to show a radio button to represent a boolean value if the following is true:<br><br><li>The key `pfm_type` is set to `boolean`<br><li>No `pfm_range_list` is set.<br><li>This key contains exactly 2 values.|
 |`pfm_segments`         |Dictionary|False|True|_ProfileCreator_: This key can be used show a segmented control.<br><br><li> The keys in the dictionary will be set as the segment titles.<br><li> The value is an array of strings where each string is the KeyPath for each key to show under the selected segment.|
 |`pfm_sensitive`        |Boolean|False|True|Indication that the value for this key might be sensitive and that encrypting the profile might be neccessary to protect the value.|
@@ -109,6 +110,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_value_processor`|String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
 |`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
 |`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
+|`pfm_value_unique`|Boolean|False|True|_ProfileCreator_: When used in a payload subkey that has `pfm_type` or `pfm_type_input` set to `array`, the items in the array must be unique.|
 |`pfm_value_unit`|String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
 |`pfm_view`|String|False|True|_ProfileCreator_: The view used to represent the payload key.<br><br>These are the supported view override values:<br><br><li>`slider`</li><br>_Note: This key is not needed for most payload keys and should not be included unless you need to change the default view._|
 
