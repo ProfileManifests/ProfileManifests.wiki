@@ -12,7 +12,7 @@ ex. `com.apple.MCX-TimeServer.plist`
 2. Add `pfm_subdomain` into the manifest at the [root level](https://github.com/erikberglund/ProfileManifests/wiki/Getting-Started#root-level).
 ```
 <key>pfm_subdomain</key>
-<string>com.apple.MCX-TimeServer</string>
+<string>TimeServer</string>
 ```
 3. Set the `PayloadDisplayName` to the domain (ex. com.apple.MCX) to avoid confusion.
     - Otherwise, if the `com.apple.MCX-TimeServer` subdomain payload were added first along with `com.apple.MCX-MobileAccounts`, the first added payload's unique `PayloadDisplayName` would be displayed.
