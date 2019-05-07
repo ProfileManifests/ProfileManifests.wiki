@@ -10,6 +10,7 @@ As new keys or values are introduced in the manifest format, the `pfm_format_ver
 * [Format Version: 3](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-3)
 * [Format Version: 4](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-4)
 * [Format Version: 5](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-5)
+* [Format Version: 6](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions/#format-version-6)
 
 # Format Versions
 
@@ -92,7 +93,7 @@ This is the base version.
 * `pfm_value_unique`   
   Require all values in an array to be unique.
 
-## Format Version: 5
+## Format Version: 6
 
 **New Keys**
 
