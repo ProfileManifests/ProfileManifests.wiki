@@ -99,3 +99,6 @@ This is the base version.
 
 * `pfm_substitution_variables`   
   A list of variables that will be replaced locally or by the MDM to a dynamic value.
+
+* `pfm_value_source`   
+  Used in a substitution variable dictionary to define where the substituted value is coming from.
