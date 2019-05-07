@@ -91,3 +91,10 @@ This is the base version.
 
 * `pfm_value_unique`   
   Require all values in an array to be unique.
+
+## Format Version: 5
+
+**New Keys**
+
+* `pfm_substitution_variables`
+  A list of variables that will be replaced locally or by the MDM to a dynamic value.
