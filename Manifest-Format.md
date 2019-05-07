@@ -107,13 +107,21 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_value_copy`    |String|False|True|KeyPath to another key which value to copy as the value for this key.<br><br>_ProfileCreator_: This will disable user input for this key.|
 |`pfm_value_decimal_places`    |Integer|False|True|Only available for `pfm_type`: `float`.<br><br>Number of decimal places to be used when setting and exporting the value.|
 |`pfm_value_inverted`   |Boolean|False|True|Only available for `pfm_type`: `boolean`.<br><br>Indicates that the user entered value should be inverted. <br><br>This key is used when the `pfm_title` or `pfm_description` is worded in such a way that the value must be inverted to work as expected for the key.|
+|`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
+|`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
 |`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.|
 |`pfm_value_processor`|String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
-|`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
-|`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
 |`pfm_value_unique`|Boolean|False|True|_ProfileCreator_: When used in a payload subkey that has `pfm_type` or `pfm_type_input` set to `array`, the items in the array must be unique.|
 |`pfm_value_unit`|String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
 |`pfm_view`|String|False|True|_ProfileCreator_: The view used to represent the payload key.<br><br>These are the supported view override values:<br><br><li>`slider`</li><br>_Note: This key is not needed for most payload keys and should not be included unless you need to change the default view._|
+
+### Substitution Variables Dictionary
+
+| Key                    | Type             | Required | Description |
+|------------------------|------------------|----------|-------------|
+|`pfm_description`|String|False|Description of the substitution value.|
+|`pfm_value_placeholder`|String|False|Example substition value for the substitution variable.|
+|`pfm_value_source`|String|False|Source of the substitution value.<br><br>Supporter values: `local` and `mdm`.|
 
 ### Extended Conditions
 
