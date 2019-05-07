@@ -123,7 +123,7 @@ The `pfm_substitution_variables` dictionary key-values:
 |------------------------|------------------|----------|-------------|
 |`pfm_description`|String|False|Description of the substitution value.|
 |`pfm_value_placeholder`|String|False|Example substition value for the substitution variable.|
-|`pfm_value_source`|String|False|Source of the substitution value.<br><br>Supported values: `local` and `mdm`.|
+|`pfm_substitution_source`|String|False|Source of the substitution value.<br><br>Supported values: `local` or `mdm`.|
 
 ### Extended Conditions
 
