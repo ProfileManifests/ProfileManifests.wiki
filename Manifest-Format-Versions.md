@@ -97,5 +97,5 @@ This is the base version.
 
 **New Keys**
 
-* `pfm_substitution_variables`
+* `pfm_substitution_variables`   
   A list of variables that will be replaced locally or by the MDM to a dynamic value.
