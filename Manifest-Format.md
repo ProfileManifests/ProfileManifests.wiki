@@ -38,7 +38,7 @@ The following keys from the Preference Manifest format are used for the payload 
 
 ### Conditions
 
-The `pfm_conditionals` key must contain a dictionary the following key-value pairs:
+The `pfm_conditionals` key must contain a dictionary with the following key-value pairs:
 
 | Key                    | Type             | Required | Description |
 |------------------------|------------------|----------|-------------|
