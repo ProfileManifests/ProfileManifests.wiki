@@ -43,7 +43,7 @@ The `pfm_conditionals` key must contain a dictionary with the following key-valu
 | Key                    | Type             | Required | Description |
 |------------------------|------------------|----------|-------------|
 |`pfm_target_conditions` |Array of Dictionaries|True|Specifies conditions that this key has a dependency with.|
-|`pfm_require`           |String|False|Specifies how the key will be required if the conditions are met. Supported values are: `always` or `push`.|
+|`pfm_require`           |String|False|Specifies how the key will be required if the conditions are met. Supported values: `always` or `push`.|
 
 The `pfm_target_conditions` key must contain an array of dictionaries with the following key-value pairs:
 
@@ -72,15 +72,15 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_app_url`         |String|True|False|URL to the Application homepage.|
 |`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key.|
 |`pfm_date_allow_past` |Boolean|False|True|_ProfileCreator_: If set to true this key will allow the date picker to select dates in the past.|
-|`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values are: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
+|`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
 |`pfm_description_extended`|String|False|True|An extended and more descriptive text used to for example clarify ambiguous behaviour or add more context.|
 |`pfm_description_reference`|String|False|True|The exact description string from the documentation.|
 |`pfm_documentation_url` |String|True|True|URL to additional documentation for the key or payload.|
 |`pfm_enabled`         |Boolean|False|True|If the key should be included in the payload content by default.|
 |`pfm_excluded`        |Boolean|False|True|If the key should be excluded from the exported payload.|
-|`pfm_hidden`          |String|False|True|If the key or container should be hidden from the user by default.<br>Supported values are: `all` or `container`|
+|`pfm_hidden`          |String|False|True|If the key or container should be hidden from the user by default.<br>Supported values: `all` or `container`|
 |`pfm_icon`            |Data|True|False|Bsse64 encoded data of an image resource that is 64x64 pixels.|
-|`pfm_interaction`     |String|Required|False|How payload settings will interact when multiple payloads of the same type are installed on a device. <br>Supported values are:<br><br><li>`combined`<br><li>`exclusive`<br><li>`undefined`<br><br>[Apple Documentation](https://help.apple.com/deployment/mdm/#/mdm5370d089)|
+|`pfm_interaction`     |String|Required|False|How payload settings will interact when multiple payloads of the same type are installed on a device. <br>Supported values:<br><br><li>`combined`<br><li>`exclusive`<br><li>`undefined`<br><br>[Apple Documentation](https://help.apple.com/deployment/mdm/#/mdm5370d089)|
 |`pfm_ios_deprecated`   |String|True|True|Version of iOS that started deprecating the key or payload.|
 |`pfm_ios_max`          |String|True|True|Version of iOS that stopped supporting the key or payload.|
 |`pfm_ios_min`          |String|True|True|Version of iOS that started supporting the key or payload.|
