@@ -7,6 +7,7 @@
 * [Subdomains](https://github.com/erikberglund/ProfileManifests/wiki/Subdomains)
 
 ### Updating Manifests
+* [Contribute to an Existing Manifest](https://github.com/erikberglund/ProfileManifests/wiki/Contribute-to-an-Existing-Manifest)
 * [Manifest Updates](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Updates)
 
 ### Reference
