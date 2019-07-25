@@ -1,0 +1,53 @@
+This page provides the process for updating an existing manifest.  For those less comfortable on the command-line and/or git in general, you may find it useful to use the [Github Desktop app](https://github.com/desktop/desktop).
+
+Make sure you've [enabled the Developer menu](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar) in ProfileCreator.
+
+If you are contributing for the first time, you'll find it easier to use existing preferences and/or other manifests as models. Refer to [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#manifest-format) for more information.
+
+### 1) Fork ProfileManifests
+
+1. Fork the project on Github.
+2. Clone your fork to your local machine.
+3. Create a new branch from 'master' to work from.
+
+### 2) Access & Copy the Desired Manifest
+
+Note that manifests are located in & can be loaded from 2 different places:
+
+- Within the ProfileManifests.framework built in the ProfileCreator app.
+  - These versions are in binary format
+- In `~/Library/Application Support/ProfilePayloads`
+  - These versions are in xml format
+
+4. Navigate to your local fork of the ProfileManifests repo and find the applicable manifest file.
+> You can more easily determine the name of this file by accessing the desired payload in ProfileCreator and clicking on the name at the top.
+5. Make a copy of the manifest in `~/Library/Application Support/ProfilePayloads` within the same manifests folder.  This is the copy you'll work from.
+
+### 3) Make Changes
+
+6. Open the copied manifest in your text editor of choice.
+7. Update the `pfm_last_modified` date. If you will be adding additional preferences, you should also bump the `pfm_version` (*not* `pfm_format_version`)
+> ProfileCreator uses both of these to determine the newest manifest to use.
+8. Add or update any needed preferences and save your changes to the manifest.
+9. In ProfileCreator, select `Developer > Reload Payload Manifest` from the menu bar to see your changes.
+> It can be beneficial to focus on a single preference at a time. Once you've made the desired changes and it's appearing in ProfileCreator correctly, committing each preference change to your fork can make it easier to read for those reviewing your code.
+
+### 4) Copy & Commit Changes
+
+11. With your changes made, copy the updated manifest to the corresponding folder in your ProfileManifests fork.
+12. Commit the changes to your branch.
+> An example commit message: 'Add `<preference_key>` to <name_of_manifest>.plist'
+13. Make any necessary additional changes, save them, reload ProfileCreator, and commit until finished.
+14. Push your local changes up to your fork on Github.
+
+### 5) File a Pull Request
+
+14. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
+15. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
+16. Provide any applicable details in the PR description and submit it.
+
+Once your changes have been reviewed & your PR is accepted, you can safely delete the branch in your fork.
+
+### 6) Keep Your Fork Up-To-Date
+
+Should you want to continue contributing, as additional changes are made to the project your fork will no longer be in sync with the master branch of ProfileManifests.  Before you can make any additional changes, make sure to [complete these steps](https://help.github.com/en/articles/syncing-a-fork) to sync your fork.
