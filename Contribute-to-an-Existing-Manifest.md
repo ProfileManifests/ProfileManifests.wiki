@@ -42,9 +42,9 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 ### 5) File a Pull Request
 
-14. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
-15. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
-16. Provide any applicable details in the PR description and submit it.
+15. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
+16. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
+17. Provide any applicable details in the PR description and submit it.
 
 Once your changes have been reviewed & your PR is accepted, you can safely delete the branch in your fork.
 
