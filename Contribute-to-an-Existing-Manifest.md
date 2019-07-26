@@ -1,4 +1,4 @@
-This page provides the process for updating an existing manifest.  For those less comfortable on the command-line and/or git in general, you may find it useful to use the [Github Desktop app](https://github.com/desktop/desktop).
+This page provides the process for updating an existing manifest.  For those less comfortable on the command-line and/or with git in general, you may find it useful to use the [Github Desktop app](https://github.com/desktop/desktop).
 
 Make sure you've [enabled the Developer menu](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar) in ProfileCreator.
 
