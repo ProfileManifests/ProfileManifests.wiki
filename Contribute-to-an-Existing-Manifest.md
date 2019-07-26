@@ -28,7 +28,7 @@ Note that manifests are located in & can be loaded from 2 different places:
 6. Open the copied manifest in your text editor of choice.
 7. Update the `pfm_last_modified` date. If you will be adding additional preferences, you should also bump the `pfm_version` (*not* `pfm_format_version`)
 > ProfileCreator uses both `pfm_last_modified` & `pfm_version` to determine the newest manifest to use.
-8. Add or update any needed preferences and save your changes to the manifest. Refer to the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) document as needed.
+8. Add or update any needed preferences and save your changes to the manifest. Refer to the [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format) document as needed.
 9. In ProfileCreator, select `Developer > Reload Payload Manifest` from the menu bar to see your changes.
 > It can be beneficial to focus on a single preference at a time. Once you've made the desired changes and it's appearing in ProfileCreator correctly, committing each preference change to your fork can make it easier to read for those reviewing your code.
 
@@ -44,10 +44,10 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 14. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
 15. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
-16. Provide any applicable details in the PR description and submit it.
+16. Provide any applicable details in the PR description, including the documentation / URL you referenced (if not already included in [`pfm_documentation_url`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)) and submit it. 
 
 Once your changes have been reviewed & your PR is accepted, you can safely delete the branch in your fork.
 
 ### 6) Keep Your Fork Up-To-Date
 
-Should you want to continue contributing, as additional changes are made to the project your fork will no longer be in sync with the master branch of ProfileManifests.  Before you can make any additional changes, make sure to [complete these steps](https://help.github.com/en/articles/syncing-a-fork) to sync your fork.
+Should you want to continue contributing, as additional changes are made to the project by other contributors, your fork will no longer be in sync with the master branch of ProfileManifests.  Before you can make any additional changes, make sure to [complete these steps](https://help.github.com/en/articles/syncing-a-fork) to sync your fork.
