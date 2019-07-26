@@ -28,23 +28,23 @@ Note that manifests are located in & can be loaded from 2 different places:
 6. Open the copied manifest in your text editor of choice.
 7. Update the `pfm_last_modified` date. If you will be adding additional preferences, you should also bump the `pfm_version` (*not* `pfm_format_version`)
 > ProfileCreator uses both of these to determine the newest manifest to use.
-8. Add or update any needed preferences and save your changes to the manifest.
+8. Add or update any needed preferences and save your changes to the manifest. Refer to the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) document as needed.
 9. In ProfileCreator, select `Developer > Reload Payload Manifest` from the menu bar to see your changes.
 > It can be beneficial to focus on a single preference at a time. Once you've made the desired changes and it's appearing in ProfileCreator correctly, committing each preference change to your fork can make it easier to read for those reviewing your code.
 
 ### 4) Copy & Commit Changes
 
-11. With your changes made, copy the updated manifest to the corresponding folder in your ProfileManifests fork.
-12. Commit the changes to your branch.
+10. With your changes made, copy the updated manifest to the corresponding folder in your ProfileManifests fork.
+11. Commit the changes to your branch.
 > An example commit message: 'Add `<preference_key>` to <name_of_manifest>.plist'
-13. Make any necessary additional changes, save them, reload ProfileCreator, and commit until finished.
-14. Push your local changes up to your fork on Github.
+12. Make any necessary additional changes, save them, reload ProfileCreator, and commit until finished.
+13. Push your local changes up to your fork on Github.
 
 ### 5) File a Pull Request
 
-15. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
-16. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
-17. Provide any applicable details in the PR description and submit it.
+14. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
+15. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
+16. Provide any applicable details in the PR description and submit it.
 
 Once your changes have been reviewed & your PR is accepted, you can safely delete the branch in your fork.
 
