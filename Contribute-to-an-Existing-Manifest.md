@@ -27,7 +27,7 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 6. Open the copied manifest in your text editor of choice.
 7. Update the `pfm_last_modified` date. If you will be adding additional preferences, you should also bump the `pfm_version` (*not* `pfm_format_version`)
-> ProfileCreator uses both of these to determine the newest manifest to use.
+> ProfileCreator uses both `pfm_last_modified` & `pfm_version` to determine the newest manifest to use.
 8. Add or update any needed preferences and save your changes to the manifest. Refer to the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) document as needed.
 9. In ProfileCreator, select `Developer > Reload Payload Manifest` from the menu bar to see your changes.
 > It can be beneficial to focus on a single preference at a time. Once you've made the desired changes and it's appearing in ProfileCreator correctly, committing each preference change to your fork can make it easier to read for those reviewing your code.
