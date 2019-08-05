@@ -9,11 +9,11 @@ If you're struggling, you can always shoot a message in the [#profilecreator](ht
 ### 1) Fork ProfileManifests
 
 1. Fork the project on Github.
-- [Helpful guide](https://guides.github.com/activities/forking/)
+    - [Helpful guide](https://guides.github.com/activities/forking/)
 2. Clone your fork to your local machine.
-- [Helpful guide](https://guides.github.com/activities/forking/#clone)
+    - [Helpful guide](https://guides.github.com/activities/forking/#clone)
 3. Create a new branch from 'master' to work from.
-- [Helpful guide](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository)
+    - [Helpful guide](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository)
 
 ### 2) Access & Copy the Desired Manifest
 
@@ -45,11 +45,11 @@ Note that manifests are located in & can be loaded from 2 different places:
 11. Commit the changes to your branch.
 > An example commit message: 'Add `<preference_key>` to <name_of_manifest>.plist'
 12. Make any necessary additional changes, save them, reload ProfileCreator, and commit until finished.
-13. Push your local changes up to your fork on Github.
+13. Push your local changes up to your fork on GitHub.
 
 ### 5) File a Pull Request
 
-14. Once all changes have been pushed to your branch on Github, navigate to the ProfileManifests project.
+14. Once all changes have been pushed to your branch on GitHub, navigate to the ProfileManifests project.
 15. Having pushed your branch, you should see a button to create a Pull Request.  Click this.
 16. Provide any applicable details in the PR description, including the documentation / URL you referenced (if not already included in [`pfm_documentation_url`](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)) and submit it. 
 
