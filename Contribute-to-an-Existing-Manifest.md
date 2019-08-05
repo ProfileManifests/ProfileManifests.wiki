@@ -1,14 +1,19 @@
-This page provides the process for updating an existing manifest.  For those less comfortable on the command-line and/or with git in general, you may find it useful to use the [Github Desktop app](https://github.com/desktop/desktop).
+This page provides the best practice process for updating an existing manifest. For those less comfortable on the command-line and/or with git in general, you may find it useful to use the [Github Desktop app](https://github.com/desktop/desktop). If you're new to Github Desktop, [here's some helpful documentation](https://help.github.com/en/desktop/contributing-to-projects).
 
 Make sure you've [enabled the Developer menu](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar) in ProfileCreator.
 
-If you are contributing for the first time, you'll find it easier to use existing preferences and/or other manifests as models. Refer to [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#manifest-format) for more information.
+For those less familiar with git, the steps below are meant to be guide for "best practices". They are by no means meant to be barriers to contributing. The best way to learn is by doing and working through the struggles therein. Especially if you are contributing for the first time, you'll find it easier to use existing preferences and/or other manifests as models. Refer to [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#manifest-format) for more information.
+
+If you're struggling, you can always shoot a message in the [#profilecreator](https://macadmins.slack.com/messages/profilecreator) channel on the MacAdmins Slack.
 
 ### 1) Fork ProfileManifests
 
 1. Fork the project on Github.
+- [Helpful guide](https://guides.github.com/activities/forking/)
 2. Clone your fork to your local machine.
+- [Helpful guide](https://guides.github.com/activities/forking/#clone)
 3. Create a new branch from 'master' to work from.
+- [Helpful guide](https://help.github.com/en/articles/creating-and-deleting-branches-within-your-repository)
 
 ### 2) Access & Copy the Desired Manifest
 
@@ -25,7 +30,9 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 ### 3) Make Changes
 
-6. Open the copied manifest in your text editor of choice.
+6. Open the copied manifest in your text editor of choice. 
+
+- If you don't have a text editor other than TextEdit, [BBEdit](https://www.barebones.com/products/bbedit/index.html), [Sublime Text](https://www.sublimetext.com/), [Atom](https://atom.io/), and [VSCodium](https://vscodium.com/) are all free & fairly popular. 
 7. Update the `pfm_last_modified` date. If you will be adding additional preferences, you should also bump the `pfm_version` (*not* `pfm_format_version`)
 > ProfileCreator uses both `pfm_last_modified` & `pfm_version` to determine the newest manifest to use.
 8. Add or update any needed preferences and save your changes to the manifest. Refer to the [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format) document as needed.
