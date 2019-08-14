@@ -67,7 +67,7 @@ The following keys are used to extend the manifest format to describe settings a
 |------------------------|------------------|---------|------|-------------|
 |`pfm_allowed_file_types`|Array of Strings|False|True|File extensions or UTIs allowed when using a file as value for a `Data` key.|
 |`pfm_app_deprecated`  |String|False|True|Version of the Application that started deprecating the key or payload.|
-|`pfm_app_max`         |String|False|True|Version of the Application that stopped supporting the key or payload.|
+|`pfm_app_max`         |String|False|True|The last version of the Application that supported the key or payload.|
 |`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.|
 |`pfm_app_url`         |String|True|False|URL to the Application homepage.|
 |`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key.|
