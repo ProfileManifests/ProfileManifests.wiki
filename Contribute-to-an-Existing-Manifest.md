@@ -2,7 +2,7 @@ This page provides the best practice process for updating an existing manifest. 
 
 Make sure you've [enabled the Developer menu](https://github.com/ProfileCreator/ProfileCreator/wiki/Preferences:-Advanced#show-developer-menu-in-menu-bar) in ProfileCreator.
 
-For those less familiar with git, the steps below are meant to be guide for "best practices". They are by no means meant to be barriers to contributing. The best way to learn is by doing and working through the struggles therein. Especially if you are contributing for the first time, you'll find it easier to use existing preferences and/or other manifests as models. Refer to [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#manifest-format) for more information.
+For those less familiar with git, the steps below are meant to be a guide for "best practices". They are by no means meant to be barriers to contributing. The best way to learn is by doing and working through the struggles therein. Especially if you are contributing for the first time, you'll find it easier to use existing preferences and/or other manifests as models. Refer to [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#manifest-format) for more information.
 
 If you're struggling, you can always shoot a message in the [#profilecreator](https://macadmins.slack.com/messages/profilecreator) channel on the MacAdmins Slack.
 
