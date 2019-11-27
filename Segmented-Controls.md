@@ -3,7 +3,7 @@
 - [Organization Models](#organization)
   - [Option 1: Organize based on documentation](#option-1-organize-based-on-documentation)
   - [Option 2: Organize based on app preference menu](#option-2-organize-based-on-app-preference-menu)
-- [Creating Segmented Controls](#creating-segemented-controls)
+- [Creating Segmented Controls](#creating-segmented-controls)
   - [Core Components](#core-components)
   - [Menu Names & Ordering Menus](#menu-names--ordering-menus)
   - [Organizing Preferences into Menus](#organizing-preferences-into-menus)
@@ -35,7 +35,7 @@ When the app in question has only a few documented preferences, no documentation
 
 This way as long as someone knows where the preference lives in the application preferences they can quickly find it in ProfileCreator.
 
-## Creating Segemented Controls
+## Creating Segmented Controls
 
 The below XML dictionary is to serve as a reference point for subsequent discussions on the structure of segmented controls.
 
