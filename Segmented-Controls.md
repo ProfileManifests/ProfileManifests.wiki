@@ -157,7 +157,7 @@ While not required, it is strongly recommended to organize preferences in each a
 
 In the example image below, the menu name - `Menu 1` - is instead listed as `Menu1` in `pfm_segments`.  Spaces matter!
 
-![Example Menu Name Mismatch]()
+![Example Menu Name Mismatch](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Segmented_Controls_MenuName_Mismatch.png)
 
 ### Ordering Preferences in Menus
 
