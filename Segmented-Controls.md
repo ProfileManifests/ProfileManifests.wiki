@@ -137,7 +137,7 @@ The order of menus (left to right) is determined by the order of the menu names 
 
 Using the example XML above, it would look like:
 
-![Example Menu Structure]()
+![Example Menu Structure](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Segemented_Controls_Menus.png)
 
 Menu names must also be listed in the `pfm_segments` dictionary, where each menu has its own array of strings for defining preferences to be listed within each menu.
 
