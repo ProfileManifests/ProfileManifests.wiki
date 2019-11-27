@@ -5,7 +5,7 @@
   - [Option 2: Organize based on app preference menu](#option-2-organize-based-on-app-preference-menu)
 - [Creating Segmented Controls](#creating-segemented-controls)
   - [Core Components](#core-components)
-  - [Menu Names & Ordering Menus](#menu-names-&-ordering-menus)
+  - [Menu Names & Ordering Menus](#menu-names--ordering-menus)
   - [Organizing Preferences into Menus](#organizing-preferences-into-menus)
   - [Ordering Preferences in Menus](#ordering-preferences-in-menus)
 
