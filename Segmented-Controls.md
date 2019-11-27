@@ -1,6 +1,6 @@
 **Index**
 - [Segmented Controls](#segmented-controls)
-- [Organization](#organization)
+- [Organization Models](#organization)
   - [Option 1: Organize based on documentation](#option-1-organize-based-on-documentation)
   - [Option 2: Organize based on app preference menu](#option-2-organize-based-on-app-preference-menu)
 - [Creating Segmented Controls](#creating-segemented-controls)
@@ -17,7 +17,7 @@ Segmented controls allow you to separate and organize similar preferences togeth
 
 There are a few different approaches to how segmented controls can be organized to make it easy for users to find.
 
-## Organization
+## Organization Models
 
 ### Option #1: Organize based on documentation
 
