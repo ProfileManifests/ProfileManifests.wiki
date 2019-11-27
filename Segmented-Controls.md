@@ -5,9 +5,9 @@
   - [Option 2: Organize based on app preference menu](#option-2-organize-based-on-app-preference-menu)
 - [Creating Segmented Controls](#creating-segemented-controls)
   - [Core Components](#core-components)
-  - [Menu Names](#menu-names)
-  - [Ordering Menus](#ordering-menus)
-  - [Organizing Preferences](#organizing-preferences)
+  - [Menu Names & Ordering Menus](#menu-names-&-ordering-menus)
+  - [Organizing Preferences into Menus](#organizing-preferences-into-menus)
+  - [Ordering Preferences in Menus](#ordering-preferences-in-menus)
 
 ## Segmented Controls
 
@@ -145,7 +145,7 @@ It's very important that the desired menu names in both `pfm_range_list_titles` 
 
 While not required, it is recommended to have the order of each menu's array in `pfm_segments` to match the order of menu names in `pfm_range_list_titles`.
 
-### Organizing & Ordering Preferences
+### Organizing Preferences into Menus
 
 To organize preferences under one of the available menus, the `pfm_segments` key is used.  This dictionary should contain an array of strings for each menu.  Each array should have a key name that matches the menu name entered in `pfm_range_list_titles`.  Refer to the example XML.
 
@@ -159,7 +159,7 @@ In the example image below, the menu name - `Menu 1` - is instead listed as `Men
 
 ![Example Menu Name Mismatch]()
 
-### Ordering Preferences
+### Ordering Preferences in Menus
 
 How preferences are ordered in the GUI is *not* a function of the preference order as listed in `pfm_segments`.  Preference order is determined by the order of the actual preferences themselves listed in the manifest.
 
