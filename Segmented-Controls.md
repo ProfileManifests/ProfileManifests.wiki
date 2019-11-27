@@ -15,7 +15,7 @@ When you have a profile payload with a long list of preferences, it can be diffi
 
 Segmented controls allow you to separate and organize similar preferences together, and which helps users more easily find desired preferences.
 
-There are a few different approaches to how segmented controls can be organized to make it easy for users to find.
+There are a few different approaches to how segmented controls can be organized to make it easy for others to find.
 
 ## Organization Models
 
