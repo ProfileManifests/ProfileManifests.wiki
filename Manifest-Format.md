@@ -4,7 +4,7 @@
   * [Conditions](#conditions)
 * [Extended Manifest Format](#extended-manifest-format)
   * [Extended Conditions](#extended-conditions)
-* [Example Conditions](#example-conditions)
+* [Example Conditions & Exclusions](#example-conditions--exclusions)
 * [Table Reference Guide](#table-reference-guide)
 
 ## Manifest Format
