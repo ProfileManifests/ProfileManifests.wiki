@@ -1,11 +1,11 @@
 ## Index
 
-* [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#manifest-format)
-  * [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions)
-* [Extended Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#extended-manifest-format)
+* [Manifest Format](#manifest-format)
+  * [Conditions](#conditions)
+* [Extended Manifest Format](#extended-manifest-format)
   * [Extended Conditions](#extended-conditions)
-* [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#example-conditions)
-* [Table Reference Guide](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#table-reference-guide)
+* [Example Conditions](#example-conditions)
+* [Table Reference Guide](#table-reference-guide)
 
 ## Manifest Format
 
