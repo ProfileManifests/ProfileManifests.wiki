@@ -205,6 +205,29 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 </array>
 ```
 
+4. This condition sets the key always to be required when the key `AcceptEAPTypes` contained within the `EAPClientConfiguration` dictionary has value: `21`.
+
+```xml
+<key>pfm_conditionals</key>
+<array>
+    <dict>
+        <key>pfm_require</key>
+        <string>always</string>
+        <key>pfm_target_conditions</key>
+        <array>
+            <dict>
+                <key>pfm_contains_any</key>
+                <array>
+                    <integer>21</integer>
+                </array>
+                <key>pfm_target</key>
+                <string>EAPClientConfiguration.AcceptEAPTypes</string>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
+
 ## Table Reference Guide
 
 This is a description of the table columns in the manifest format tables.
