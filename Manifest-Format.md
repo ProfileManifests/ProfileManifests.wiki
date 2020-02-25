@@ -133,7 +133,7 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
 |------------------------|------------------|----------|-------------|
 |`pfm_domain`            |String|False|The domain for the target key to evaluate. If not set, the payload domain is used.|
 
-## Example Conditions
+## Example Conditions & Exclusions
 
 1. This condition sets the key to always be required when exported for macOS.
 
@@ -222,6 +222,35 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
                 </array>
                 <key>pfm_target</key>
                 <string>EAPClientConfiguration.AcceptEAPTypes</string>
+            </dict>
+        </array>
+    </dict>
+</array>
+```
+
+5. This exclusion will leave the associated key out of the profile if key `IsHotspot` is set to `false` AND key `PFC_InterfaceSelector` does not have value: `Hotspot2`.
+
+```xml
+<key>pfm_exclude</key>
+<array>
+    <dict>
+        <key>pfm_target_conditions</key>
+        <array>
+            <dict>
+                <key>pfm_range_list</key>
+                <array>
+                    <false/>
+                </array>
+                <key>pfm_target</key>
+                <string>IsHotspot</string>
+            </dict>
+            <dict>
+                <key>pfm_n_range_list</key>
+                <array>
+                    <string>Hotspot2</string>
+                </array>
+                <key>pfm_target</key>
+                <string>PFC_InterfaceSelector</string>
             </dict>
         </array>
     </dict>
