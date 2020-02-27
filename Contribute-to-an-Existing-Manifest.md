@@ -6,6 +6,8 @@ For those less familiar with git, the steps below are meant to be a guide for "b
 
 If you're struggling, you can always shoot a message in the [#profilecreator](https://macadmins.slack.com/messages/profilecreator) channel on the MacAdmins Slack.
 
+Know that some manifests have many of the same preferences, like Google Chrome, Brave, and Microsoft Edge, as well as the Restrictions payloads for macOS, iOS, and tvOS.  As such, if changes are being made to any one of these they likely will need to be made elsewhere. See [Related Manifests](https://github.com/ProfileCreator/ProfileManifests/wiki/Related-Manifests) for more info.
+
 ### 1) Fork ProfileManifests
 
 1. Fork the project on Github.
