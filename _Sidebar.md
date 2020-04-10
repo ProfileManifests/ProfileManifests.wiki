@@ -6,7 +6,7 @@
 * [User-Provided Key Names](https://github.com/ProfileCreator/ProfileManifests/wiki/User-Provided-Key-Names)
 * [Subdomains](https://github.com/ProfileCreator/ProfileManifests/wiki/Subdomains)
 * [Segmented Controls](https://github.com/ProfileCreator/ProfileManifests/wiki/Segmented-Controls)
-* [Preference Structures](https://github.com/ProfileCreator/ProfileManifests/wiki/Preference-Structures)
+* [Array of Dictionaries](https://github.com/ProfileCreator/ProfileManifests/wiki/Array-of-Dictionaries)
 
 ### Updating Manifests
 * [Contribute to an Existing Manifest](https://github.com/ProfileCreator/ProfileManifests/wiki/Contribute-to-an-Existing-Manifest)
