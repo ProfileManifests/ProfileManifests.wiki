@@ -1,11 +1,13 @@
 Because of how ProfileCreator displays arrays and dictionaries in the interface, preferences that involve an `array of dictionaries` requires a specific format in order to display properly.
 
-An example of this format is below.  There are several important components to making this display properly:
+There are several important components to making this display properly:
 
 1. The base preference has a `pfm_type` of **`array`**
 2. The base preference has a single subkey with a `pfm_type` of **`dictionary`** with no `pfm_name` key
 3. Critically, the dictionary subkey has a `pfm_hidden` key with a value of **`container`**
 4. All dictionary preferences are subkeys of the single dictionary subkey
+
+An example of this format is below.
 
 ```xml
 <dict>
