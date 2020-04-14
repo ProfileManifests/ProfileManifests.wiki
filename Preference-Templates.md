@@ -8,11 +8,15 @@ Below are a number of examples of common and more complex preference formats whi
 * [Strings](#strings)
   * [String Textbox](#string-textbox)
   * [String with Placeholder](#string-with-placeholder)
-  * [String with Defined Options](#string-with-defined-options)
-  * [String with User-Friendly Defined Options](#string-with-user--friendly-defined-options)
+  * [String Textbox with Format](#string-textbox-with-format)
+  * [String Dropdown List](#string-dropdown-list)
+  * [String with User-Friendly Dropdown List](#string-with-user-friendly-dropdown-list)
 * [Integers](#integers)
   * [Integer Textbox](#integer-textbox)
-  * [Integer with Defined Options](#integer-with-defined-options)
+  * [Integer Textbox with Range](#integer-textbox-with-range)
+  * [Integer with Placeholder](#integer-with-placeholder)
+  * [Integer Dropdown List](#integer-dropdown-list)
+  * [Integer with User-Friendly Dropdown List](#integer-with-user-friendly-dropdown-list)
 * [Real / Floating Point](#real--floating-point)
 * [Arrays](#arrays)
   * [Array of Strings](#array-of-strings)
@@ -98,7 +102,28 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 
 [Back to top](#index)
 
-### String with Defined Options
+### String Textbox with Format
+
+When the supplied string requires specific formatting. Regular expression that marks text in red when the entered value does not match. Helpful when a placeholder is also included.
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>String pref description</string>
+	<key>pfm_format</key>
+	<string>^https?://.*$</string>
+	<key>pfm_name</key>
+	<string>StringPrefName</string>
+	<key>pfm_type</key>
+	<string>string</string>
+	<key>pfm_value_placeholder</key>
+	<string>https://example.com</string>
+</dict>
+```
+
+[Back to top](#index)
+
+### String with Dropdown List
 
 ```xml
 <dict>
@@ -119,7 +144,9 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 
 [Back to top](#index)
 
-### String with User-Friendly Defined Options
+### String with User-Friendly Dropdown List
+
+Rather than display the actual string options themselves, display more user-friendly text corresponding to each value. Makes it clearer what each option means.
 
 ```xml
 <dict>
@@ -165,6 +192,27 @@ The default integer format.
 
 [Back to top](#index)
 
+### Integer Textbox with Range
+
+When there is a concrete minimum and/or maximum integer value. Permits any number in the range, including the number supplied (effectively ≥ and ≤).
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Integer pref description</string>
+	<key>pfm_name</key>
+	<string>IntegerPrefName</string>
+	<key>pfm_range_max</key>
+	<integer>100</integer>
+	<key>pfm_range_min</key>
+	<integer>1</integer>
+	<key>pfm_type</key>
+	<string>integer</string>
+</dict>
+```
+
+[Back to top](#index)
+
 ### Integer with Placeholder
 
 Unlike `pfm_default` which inputs the default value without user interaction, `pfm_value_placeholder` shows a suggested or example value that is not supplied as the preference value.
@@ -184,7 +232,7 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 
 [Back to top](#index)
 
-### Integer with Defined Options
+### Integer Dropdown List
 
 For when only certain integer values are permissible.
 
@@ -194,6 +242,12 @@ For when only certain integer values are permissible.
 	<string>Integer pref description</string>
 	<key>pfm_name</key>
 	<string>IntegerPrefName</string>
+	<key>pfm_range_list</key>
+	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+		<integer>3</integer>
+	</array>
 	<key>pfm_type</key>
 	<string>integer</string>
 </dict>
@@ -201,12 +255,31 @@ For when only certain integer values are permissible.
 
 [Back to top](#index)
 
-### Integer with Range
+### Integer with User-Friendly Dropdown List
 
-For when there is concrete minimum and/or maximum value.
+Rather than display the integer options themselves, display text corresponding to each value. Makes it clearer what each option means.
 
 ```xml
-
+<dict>
+	<key>pfm_description</key>
+	<string>Integer pref description</string>
+	<key>pfm_name</key>
+	<string>IntegerPrefName</string>
+	<key>pfm_range_list</key>
+	<array>
+		<integer>0</integer>
+		<integer>1</integer>
+		<integer>3</integer>
+	</array>
+	<key>pfm_range_list_titles</key>
+	<array>
+		<string>Option 1</string>
+		<string>Option 2</string>
+		<string>Option 3</string>
+	</array>
+	<key>pfm_type</key>
+	<string>integer</string>
+</dict>
 ```
 
 [Back to top](#index)
