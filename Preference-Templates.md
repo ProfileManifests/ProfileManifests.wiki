@@ -369,7 +369,6 @@ When a given string value can only be used once.
 			<string>string</string>
 		</dict>
 	</array>
-
 	<key>pfm_type</key>
 	<string>array</string>
 	<key>pfm_value_unique</key>
