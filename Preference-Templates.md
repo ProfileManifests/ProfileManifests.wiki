@@ -292,4 +292,53 @@ Rather than display the integer options themselves, display text corresponding t
 
 ### Array of Dictionaries
 
+More detailed info can be found on [this wiki page](https://github.com/ProfileCreator/ProfileManifests/wiki/Array-of-Dictionaries).
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>ARRAY OF DICTIONARIES DESCRIPTION</string>
+	<key>pfm_name</key>
+	<string>ARRAY_OF_DICTIONARIES_KEY</string>
+	<key>pfm_subkeys</key>
+	<array>
+		<dict>
+			<key>pfm_hidden</key>
+			<string>container</string>
+			<key>pfm_subkeys</key>
+			<array>
+				<dict>
+					<key>pfm_description</key>
+					<string>PREF 1 KEY DESCRIPTION</string>
+					<key>pfm_name</key>
+					<string>PREF_1_KEY</string>
+					<key>pfm_title</key>
+					<string>PREF 1 FRIENDLY NAME</string>
+					<key>pfm_type</key>
+					<string>string</string>
+				</dict>
+				<dict>
+					<key>pfm_description</key>
+					<string>PREF 2 KEY DESCRIPTION</string>
+					<key>pfm_name</key>
+					<string>PREF_2_KEY</string>
+					<key>pfm_title</key>
+					<string>PREF 2 FRIENDLY NAME</string>
+					<key>pfm_type</key>
+					<string>string</string>
+				</dict>
+			</array>
+			<key>pfm_type</key>
+			<string>dictionary</string>
+		</dict>
+	</array>
+	<key>pfm_title</key>
+	<string>NAME OF ARRAY OF DICTIONARIES</string>
+	<key>pfm_type</key>
+	<string>array</string>
+</dict>
+```
+
+[Back to top](#index)
+
 ## Dictionaries
