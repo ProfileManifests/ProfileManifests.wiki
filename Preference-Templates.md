@@ -18,6 +18,7 @@ Below are a number of examples of common and more complex preference formats whi
   * [Integer Dropdown List](#integer-dropdown-list)
   * [Integer with User-Friendly Dropdown List](#integer-with-user-friendly-dropdown-list)
 * [Real / Floating Point](#real--floating-point)
+  * [Real with Decimal Places](#real-with-decimal-places)
 * [Arrays](#arrays)
   * [Array of Strings Textbox](#array-of-strings-textbox)
   * [Array of Strings Dropdown List](#array-of-strings-dropdown-list)
