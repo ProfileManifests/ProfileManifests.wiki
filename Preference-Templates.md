@@ -246,7 +246,7 @@ For when only certain integer values are permissible.
 	<array>
 		<integer>0</integer>
 		<integer>1</integer>
-		<integer>3</integer>
+		<integer>2</integer>
 	</array>
 	<key>pfm_type</key>
 	<string>integer</string>
