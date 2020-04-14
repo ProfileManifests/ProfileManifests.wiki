@@ -32,6 +32,8 @@ The default boolean format. :ballot_box_with_check: = true ; :black_square_butto
 
 ### Boolean Radio Button
 
+Requires the use of the `pfm_range_list_titles` array. The first option listed in the array is `false`, the second is `true`.
+
 ```xml
 <dict>
 	<key>pfm_description</key>
