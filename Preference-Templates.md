@@ -1,4 +1,4 @@
-Below are a number of examples of common and more complex preference formats which can be used as templates when creating new manifests or updating existing ones.
+Below are a number of examples of common and more complex preference formats which can be used as templates and best practices when creating new manifests or updating existing ones.
 
 ## Index
 
@@ -44,7 +44,7 @@ The default boolean format. :ballot_box_with_check: = true ; :black_square_butto
 
 ### Boolean Radio Button
 
-Requires the use of the `pfm_range_list_titles` array. The first option listed in the array is `false`, the second is `true`.
+Displays text options, rather than the actual `true | false` values. Requires the use of the `pfm_range_list_titles` array. The first option listed in the array is `false`, the second is `true`.
 
 ```xml
 <dict>
@@ -269,7 +269,7 @@ Rather than display the integer options themselves, display text corresponding t
 	<array>
 		<integer>0</integer>
 		<integer>1</integer>
-		<integer>3</integer>
+		<integer>2</integer>
 	</array>
 	<key>pfm_range_list_titles</key>
 	<array>
