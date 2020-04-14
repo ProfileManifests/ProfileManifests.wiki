@@ -288,6 +288,10 @@ Rather than display the integer options themselves, display text corresponding t
 
 ## Real / Floating Point
 
+Preferences for real / floating point values can have a `pfm_type` of either `real` OR `float`.
+
+### Real with Decimal Places
+
 ## Arrays
 
 ### Array of Strings Textbox
