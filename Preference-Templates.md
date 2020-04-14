@@ -293,6 +293,23 @@ Preferences for real / floating point values can have a `pfm_type` of either `re
 
 ### Real with Decimal Places
 
+Limit the decimal places used for the preference value.
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Real pref description</string>
+	<key>pfm_name</key>
+	<string>RealPrefName</string>
+	<key>pfm_type</key>
+	<string>real</string>
+	<key>pfm_value_decimal_places</key>
+	<integer>2</integer>
+</dict>
+```
+
+[Back to top](#index)
+
 ## Arrays
 
 ### Array of Strings Textbox
