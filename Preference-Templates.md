@@ -1,5 +1,7 @@
 Below are a number of examples of common and more complex preference formats which can be used as templates when creating new manifests or updating existing ones.
 
+## Index
+
 * [Boolean](#boolean)
   * [Boolean Checkbox](#boolean-checkbox)
   * [Boolean Radio Button](#boolean-radio-button)
@@ -26,6 +28,8 @@ The default boolean format. :ballot_box_with_check: = true ; :black_square_butto
 </dict>
 ```
 
+[Back to top](#index)
+
 ### Boolean Radio Button
 
 ```xml
@@ -43,6 +47,8 @@ The default boolean format. :ballot_box_with_check: = true ; :black_square_butto
 	<string>boolean</string>
 </dict>
 ```
+
+[Back to top](#index)
 
 ## Strings
 
