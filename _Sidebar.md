@@ -16,6 +16,7 @@
 ### Reference
 * [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)
 * [Manifest Format Versions](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format-Versions)
+* [Preference Templates](https://github.com/ProfileCreator/ProfileManifests/wiki/Preference-Templates)
 
 ### ProfileCreator GUI
 
