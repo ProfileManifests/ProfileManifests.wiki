@@ -19,7 +19,9 @@ Below are a number of examples of common and more complex preference formats whi
   * [Integer with User-Friendly Dropdown List](#integer-with-user-friendly-dropdown-list)
 * [Real / Floating Point](#real--floating-point)
 * [Arrays](#arrays)
-  * [Array of Strings](#array-of-strings)
+  * [Array of Strings Textbox](#array-of-strings-textbox)
+  * [Array of Strings Dropdown List](#array-of-strings-dropdown-list)
+  * [Array of Strings Dropdown List Without Duplication](#array-of-strings-dropdown-list-without-duplication)
   * [Array of Dictionaries](#array-of-dictionaries)
 * [Dictionaries](#dictionaries)
 
@@ -288,7 +290,94 @@ Rather than display the integer options themselves, display text corresponding t
 
 ## Arrays
 
-### Array of Strings
+### Array of Strings Textbox
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Array pref description</string>
+	<key>pfm_name</key>
+	<string>ArrayPrefName</string>
+	<key>pfm_subkeys</key>
+	<array>
+		<dict>
+			<key>pfm_title</key>
+			<string>String Pref Name</string>
+			<key>pfm_type</key>
+			<string>string</string>
+		</dict>
+	</array>
+	<key>pfm_type</key>
+	<string>array</string>
+</dict>
+```
+
+[Back to top](#index)
+
+### Array of Strings Dropdown List
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Array pref description</string>
+	<key>pfm_name</key>
+	<string>ArrayPrefName</string>
+	<key>pfm_subkeys</key>
+	<array>
+		<dict>
+			<key>pfm_range_list</key>
+			<array>
+				<string>String Option 1</string>
+				<string>String Option 2</string>
+				<string>String Option 3</string>
+			</array>
+			<key>pfm_title</key>
+			<string>String Pref Name</string>
+			<key>pfm_type</key>
+			<string>string</string>
+		</dict>
+	</array>
+	<key>pfm_type</key>
+	<string>array</string>
+</dict>
+```
+
+[Back to top](#index)
+
+### Array of Strings Dropdown List Without Duplication
+
+When a given string value can only be used once.
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Array pref description</string>
+	<key>pfm_name</key>
+	<string>ArrayPrefName</string>
+	<key>pfm_subkeys</key>
+	<array>
+		<dict>
+			<key>pfm_range_list</key>
+			<array>
+				<string>String Option 1</string>
+				<string>String Option 2</string>
+				<string>String Option 3</string>
+			</array>
+			<key>pfm_title</key>
+			<string>String Pref Name</string>
+			<key>pfm_type</key>
+			<string>string</string>
+		</dict>
+	</array>
+
+	<key>pfm_type</key>
+	<string>array</string>
+	<key>pfm_value_unique</key>
+	<true/>
+</dict>
+```
+
+[Back to top](#index)
 
 ### Array of Dictionaries
 
