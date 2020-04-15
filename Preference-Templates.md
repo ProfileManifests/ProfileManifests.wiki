@@ -25,7 +25,6 @@ Below are a number of examples of common and more complex preference formats whi
   * [Array of Strings Textbox](#array-of-strings-textbox)
   * [Array of Strings Dropdown List](#array-of-strings-dropdown-list)
   * [Array of Strings Dropdown List Without Duplication](#array-of-strings-dropdown-list-without-duplication)
-  * [Array of Strings Checkbox](#array-of-strings-checkbox)
   * [Array of Dictionaries](#array-of-dictionaries)
 * [Dictionaries](#dictionaries)
 
@@ -226,9 +225,9 @@ Rather than display the actual string options themselves, display more user-frie
 
 [Back to top](#index)
 
-### Strings Checkbox
+### String Checkbox
 
-Alternative to the default dropdown menu for strings.
+Alternative to the default dropdown menu when `pfm_range_list` is used for strings.
 
 ```xml
 <dict>
