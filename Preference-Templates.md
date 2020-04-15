@@ -365,6 +365,8 @@ Limit the decimal places used for the preference value.
 
 ### Array of Strings Textbox
 
+With this template, `pfm_title` is used in place of `pfm_value_placeholder` for the strings.
+
 ```xml
 <dict>
 	<key>pfm_description</key>
@@ -423,7 +425,7 @@ Limit the decimal places used for the preference value.
 
 ### Array of Strings Dropdown List Without Duplication
 
-When a given string value can only be used once.
+When a given string value can only be used once. `pfm_value_unique` prevents multiple use.
 
 ```xml
 <dict>
