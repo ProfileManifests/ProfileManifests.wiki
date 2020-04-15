@@ -20,7 +20,10 @@ Below are a number of examples of common and more complex preference formats whi
   * [Integer Dropdown List](#integer-dropdown-list)
   * [Integer with User-Friendly Dropdown List](#integer-with-user-friendly-dropdown-list)
 * [Real / Floating Point](#real--floating-point)
-  * [Real with Decimal Places](#real-with-decimal-places)
+  * [Real Textbox](#real-textbox)
+  * [Real Textbox with Decimal Places](#real-textbox-with-decimal-places)
+  * [Real Textbox with Range](#real-textbox-with-range)
+  * [Real Slider](#real-slider)
 * [Arrays](#arrays)
   * [Array of Strings Textbox](#array-of-strings-textbox)
   * [Array of Strings Dropdown List](#array-of-strings-dropdown-list)
@@ -396,9 +399,9 @@ Preferences for real / floating point values can have a `pfm_type` of either `re
 
 [Back to top](#index)
 
-### Real with Decimal Places
+### Real Textbox with Decimal Places
 
-Limit the decimal places used for the preference value.
+Limit the decimal places used for the preference value. For example, entering `0.1` translates to a value of `0.10000000000000001`. Limiting to 2 decimal places instead becomes `0.10`.
 
 ```xml
 <dict>
@@ -413,7 +416,34 @@ Limit the decimal places used for the preference value.
 </dict>
 ```
 
+![Real Textbox Decimals 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Real_Textbox_Decimals1.png)
+
+![Real Textbox Decimals 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Real_Textbox_Decimals2.png)
+
 [Back to top](#index)
+
+### Real Textbox with Range
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Real pref description</string>
+	<key>pfm_name</key>
+	<string>RealPrefName</string>
+	<key>pfm_range_max</key>
+	<real>1</real>
+	<key>pfm_range_min</key>
+	<real>0</real>
+	<key>pfm_type</key>
+	<string>real</string>
+</dict>
+```
+
+![Real Textbox Range](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Real_Textbox_Range.png)
+
+[Back to top](#index)
+
+### Real Slider
 
 ## Arrays
 
