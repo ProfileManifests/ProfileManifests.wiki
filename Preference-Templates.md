@@ -134,7 +134,7 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 </dict>
 ```
 
-![Boolean Checkbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Textbox_Placeholder.png)
+![String Textbox Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Textbox_Placeholder.png)
 
 [Back to top](#index)
 
@@ -237,9 +237,9 @@ Alternative to the default dropdown menu when `pfm_range_list` is used for strin
 	<string>StringPrefName</string>
 	<key>pfm_range_list</key>
 	<array>
-		<string>String Option 1</string>
-		<string>String Option 2</string>
-		<string>String Option 3</string>
+		<string>StringOption1</string>
+		<string>StringOption2</string>
+		<string>StringOption3</string>
 	</array>
 	<key>pfm_title</key>
 	<string>String Pref Name</string>
