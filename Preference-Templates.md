@@ -43,6 +43,8 @@ The default boolean format. :ballot_box_with_check: = true ; :black_square_butto
 </dict>
 ```
 
+![Boolean Checkbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Boolean_Checkbox.png)
+
 [Back to top](#index)
 
 ### Boolean Radio Button
@@ -65,6 +67,8 @@ Displays text options, rather than the actual `true | false` values. Requires th
 </dict>
 ```
 
+![Boolean Radio](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Boolean_Radio.png)
+
 [Back to top](#index)
 
 ## Strings
@@ -84,6 +88,8 @@ The default string format.
 </dict>
 ```
 
+![String Textbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Textbox.png)
+
 [Back to top](#index)
 
 ### String with Placeholder
@@ -102,6 +108,8 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 	<string>Suggested or example placeholder value</string>
 </dict>
 ```
+
+![Boolean Checkbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Textbox_Placeholder.png)
 
 [Back to top](#index)
 
@@ -124,6 +132,12 @@ When the supplied string requires specific formatting. Regular expression that m
 </dict>
 ```
 
+![String Format 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Format1.png)
+
+![String Format 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Format2.png)
+
+![String Format 3](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Format3.png)
+
 [Back to top](#index)
 
 ### String with Dropdown List
@@ -144,6 +158,10 @@ When the supplied string requires specific formatting. Regular expression that m
 	<string>string</string>
 </dict>
 ```
+
+![String Dropdown 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown1.png)
+
+![String Dropdown 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown2.png)
 
 [Back to top](#index)
 
@@ -174,6 +192,10 @@ Rather than display the actual string options themselves, display more user-frie
 </dict>
 ```
 
+![String Friendly Dropdown 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown_Friendly1.png)
+
+![String Friendly Dropdown 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown_Friendly2.png)
+
 [Back to top](#index)
 
 ## Integers
@@ -192,6 +214,8 @@ The default integer format.
 	<string>integer</string>
 </dict>
 ```
+
+![Integer Textbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Textbox.png)
 
 [Back to top](#index)
 
@@ -214,6 +238,8 @@ When there is a concrete minimum and/or maximum integer value. Permits any numbe
 </dict>
 ```
 
+![Integer Textbox Range](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Textbox_Range.png)
+
 [Back to top](#index)
 
 ### Integer with Placeholder
@@ -232,6 +258,8 @@ Unlike `pfm_default` which inputs the default value without user interaction, `p
 	<integer>5</integer>
 </dict>
 ```
+
+![Integer Textbox Placeholder](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Textbox_Placeholder.png)
 
 [Back to top](#index)
 
@@ -255,6 +283,10 @@ For when only certain integer values are permissible.
 	<string>integer</string>
 </dict>
 ```
+
+![Integer Dropdown 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Dropdown1.png)
+
+![Integer Dropdown 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Dropdown2.png)
 
 [Back to top](#index)
 
@@ -285,11 +317,30 @@ Rather than display the integer options themselves, display text corresponding t
 </dict>
 ```
 
+![Integer Dropdown Friendly](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Integer_Dropdown_Friendly.png)
+
 [Back to top](#index)
 
 ## Real / Floating Point
 
 Preferences for real / floating point values can have a `pfm_type` of either `real` OR `float`.
+
+### Real Textbox
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Real pref description</string>
+	<key>pfm_name</key>
+	<string>RealPrefName</string>
+	<key>pfm_type</key>
+	<string>real</string>
+</dict>
+```
+
+![Real Textbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Real_Textbox.png)
+
+[Back to top](#index)
 
 ### Real with Decimal Places
 
@@ -334,6 +385,8 @@ Limit the decimal places used for the preference value.
 </dict>
 ```
 
+![Array of Strings Textbox](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Array_of_Strings_Textbox.png)
+
 [Back to top](#index)
 
 ### Array of Strings Dropdown List
@@ -363,6 +416,8 @@ Limit the decimal places used for the preference value.
 	<string>array</string>
 </dict>
 ```
+
+![Array of Strings Dropdown](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Array_of_Strings_Dropdown.png)
 
 [Back to top](#index)
 
@@ -397,6 +452,10 @@ When a given string value can only be used once.
 	<string>array</string>
 </dict>
 ```
+
+![Array of Strings Dropdown Unique 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Array_of_Strings_Dropdown_Unique1.png)
+
+![Array of Strings Dropdown Unique 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Array_of_Strings_Dropdown_Unique2.png)
 
 [Back to top](#index)
 
