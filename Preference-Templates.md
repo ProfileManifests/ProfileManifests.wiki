@@ -389,12 +389,12 @@ When a given string value can only be used once.
 			<string>String Pref Name</string>
 			<key>pfm_type</key>
 			<string>string</string>
+			<key>pfm_value_unique</key>
+			<true/>
 		</dict>
 	</array>
 	<key>pfm_type</key>
 	<string>array</string>
-	<key>pfm_value_unique</key>
-	<true/>
 </dict>
 ```
 
