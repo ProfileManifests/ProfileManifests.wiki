@@ -12,6 +12,7 @@ Below are a number of examples of common and more complex preference formats whi
   * [String Textbox with Format](#string-textbox-with-format)
   * [String Dropdown List](#string-dropdown-list)
   * [String with User-Friendly Dropdown List](#string-with-user-friendly-dropdown-list)
+  * [String Checkbox](#string-checkbox)
 * [Integers](#integers)
   * [Integer Textbox](#integer-textbox)
   * [Integer Textbox with Range](#integer-textbox-with-range)
@@ -24,6 +25,7 @@ Below are a number of examples of common and more complex preference formats whi
   * [Array of Strings Textbox](#array-of-strings-textbox)
   * [Array of Strings Dropdown List](#array-of-strings-dropdown-list)
   * [Array of Strings Dropdown List Without Duplication](#array-of-strings-dropdown-list-without-duplication)
+  * [Array of Strings Checkbox](#array-of-strings-checkbox)
   * [Array of Dictionaries](#array-of-dictionaries)
 * [Dictionaries](#dictionaries)
 
@@ -166,6 +168,8 @@ When the supplied string requires specific formatting. Regular expression that m
 
 ### String with Dropdown List
 
+Default when `pfm_range_list` is used with string preferences.
+
 ```xml
 <dict>
 	<key>pfm_description</key>
@@ -219,6 +223,33 @@ Rather than display the actual string options themselves, display more user-frie
 ![String Friendly Dropdown 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown_Friendly1.png)
 
 ![String Friendly Dropdown 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_String_Dropdown_Friendly2.png)
+
+[Back to top](#index)
+
+### Strings Checkbox
+
+Alternative to the default dropdown menu for strings.
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>String pref description</string>
+	<key>pfm_name</key>
+	<string>StringPrefName</string>
+	<key>pfm_range_list</key>
+	<array>
+		<string>String Option 1</string>
+		<string>String Option 2</string>
+		<string>String Option 3</string>
+	</array>
+	<key>pfm_title</key>
+	<string>String Pref Name</string>
+	<key>pfm_type</key>
+	<string>string</string>
+	<key>pfm_type_input</key>
+	<string>boolean</string>
+</dict>
+```
 
 [Back to top](#index)
 
