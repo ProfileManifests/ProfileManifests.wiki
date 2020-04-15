@@ -5,6 +5,7 @@ Below are a number of examples of common and more complex preference formats whi
 * [Boolean](#boolean)
   * [Boolean Checkbox](#boolean-checkbox)
   * [Boolean Radio Button](#boolean-radio-button)
+  * [Boolean Inverted](#boolean-inverted)
 * [Strings](#strings)
   * [String Textbox](#string-textbox)
   * [String with Placeholder](#string-with-placeholder)
@@ -68,6 +69,29 @@ Displays text options, rather than the actual `true | false` values. Requires th
 ```
 
 ![Boolean Radio](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Boolean_Radio.png)
+
+[Back to top](#index)
+
+### Boolean Inverted
+
+For specific scenarios where the preference wording requires the value supplied to be inverted. As a result, if `true` is selected ProfileCreator will instead list `false`, and vice versa.
+
+```xml
+<dict>
+	<key>pfm_description</key>
+	<string>Boolean pref description</string>
+	<key>pfm_name</key>
+	<string>BooleanPrefName</string>
+	<key>pfm_type</key>
+	<string>boolean</string>
+	<key>pfm_value_inverted</key>
+	<true/>
+</dict>
+```
+
+![Boolean Inverted 1](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Boolean_Inverted1.png)
+
+![Boolean Inverted 2](https://github.com/ProfileCreator/ProfileCreator/blob/master/resources/wiki/Pref_Templates_Boolean_Inverted2.png)
 
 [Back to top](#index)
 
