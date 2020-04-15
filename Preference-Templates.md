@@ -8,7 +8,7 @@ Below are a number of examples of common and more complex preference formats whi
   * [Boolean Inverted](#boolean-inverted)
 * [Strings](#strings)
   * [String Textbox](#string-textbox)
-  * [String with Placeholder](#string-with-placeholder)
+  * [String Textbox with Placeholder](#string-textbox-with-placeholder)
   * [String Textbox with Format](#string-textbox-with-format)
   * [String Dropdown List](#string-dropdown-list)
   * [String with User-Friendly Dropdown List](#string-with-user-friendly-dropdown-list)
@@ -120,7 +120,7 @@ The default string format.
 
 [Back to top](#index)
 
-### String with Placeholder
+### String Textbox with Placeholder
 
 Unlike `pfm_default` which inputs the default value without user interaction, `pfm_value_placeholder` shows a suggested or example value that is not supplied as the preference value.
 
