@@ -102,7 +102,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_tvos_deprecated`  |String|True|True|Version of tvOS that started deprecating the key or payload.|
 |`pfm_tvos_max`         |String|True|True|Version of tvOS that stopped supporting the key or payload.|
 |`pfm_tvos_min`         |String|True|True|Version of tvOS that started supporting the key or payload.|
-|`pfm_unique`           |Boolean|Required|False|Indicates if multiple payloads of this type can be installed on a device.|
+|`pfm_unique`           |Boolean|Required|False|Indicates if multiple payloads of this type can be installed on a device. `true` = one payload; `false` = multiple payloads|
 |`pfm_user_approved`    |Boolean|True|True|Requires the device to be user approved, or enrolled using DEP for this key or payload to work.|
 |`pfm_value_copy`    |String|False|True|KeyPath to another key which value to copy as the value for this key.<br><br>_ProfileCreator_: This will disable user input for this key.|
 |`pfm_value_decimal_places`    |Integer|False|True|Only available for `pfm_type`: `float`.<br><br>Number of decimal places to be used when setting and exporting the value.|
