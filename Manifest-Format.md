@@ -111,7 +111,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
 |`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value.|
 |`pfm_value_processor`|String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
-|`pfm_value_unique`|Boolean|False|True|_ProfileCreator_: When used in a payload subkey that has `pfm_type` or `pfm_type_input` set to `array`, the items in the array must be unique.|
+|`pfm_value_unique`|Boolean|False|True|_ProfileCreator_: When used in a payload subkey that has `pfm_type` or `pfm_type_input` set to `array`, the items in the array must be unique. This key should be used as part of the `pfm_subkeys`, not the array preference itself.|
 |`pfm_value_unit`|String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
 |`pfm_view`|String|False|True|_ProfileCreator_: The view used to represent the payload key.<br><br>These are the supported view override values:<br><br><li>`slider`</li><br>_Note: This key is not needed for most payload keys and should not be included unless you need to change the default view._|
 
