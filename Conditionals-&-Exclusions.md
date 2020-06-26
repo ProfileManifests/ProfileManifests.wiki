@@ -17,7 +17,7 @@ When a `pfm_target` is for a preference that lives within a dictionary, both the
 
 `<dictionary_pfm_name>.<preference_key_pfm_name>`
 
-For example, when a targeting a preference key of `Action` within `pfm_subkeys` of a dictionary with a `pfm_name` of `OnDemandRules`, the resulting XML for the rule is:
+For example, when targeting a preference key of `Action` within `pfm_subkeys` of a dictionary with a `pfm_name` of `OnDemandRules`, the resulting XML for the rule is:
 ```
 <key>pfm_target</key>
 <string>OnDemandRules.Action</string>
