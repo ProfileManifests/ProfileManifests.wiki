@@ -1,6 +1,6 @@
-You can refer to the descriptions for `pfm_conditionals` `pfm_exclude` on the [Manifest Format wiki](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format).
+You can refer to the descriptions for `pfm_conditionals` `pfm_exclude` on the [Manifest Format wiki](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format).
 
-Several [example conditions can be found here](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format#example-conditions).
+Several [example conditions can be found here](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#example-conditions--exclusions).
 
 ## Purpose
 
@@ -17,11 +17,7 @@ When a `pfm_target` is for a preference that lives within a dictionary, both the
 
 `<dictionary_pfm_name>.<preference_key_pfm_name>`
 
-For example, when targeting a preference key of `Action` within `pfm_subkeys` of a dictionary with a `pfm_name` of `OnDemandRules`, the resulting XML for the rule is:
-```
-<key>pfm_target</key>
-<string>OnDemandRules.Action</string>
-```
+Refer to example #4 under [Example Conditions](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#example-conditions--exclusions)
 
 ## Conditionals
 
@@ -35,7 +31,7 @@ The `pfm_exclude` key allows you to define rules that will present warning(s) wi
 
 ## Format
 
-The format for both conditionals and exclusions are nearly identical.  See [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format#conditions) for options & details and the [Example Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format#example-conditions)
+The format for both conditionals and exclusions are nearly identical.  See [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#conditions) for options & details and the [Example Conditions](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#example-conditions--exclusions)
 
 ## Logical AND, not OR
 
