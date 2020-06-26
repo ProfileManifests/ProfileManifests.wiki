@@ -9,6 +9,20 @@ The `pfm_conditionals` and `pfm_exclude` keys allow you to incorporate logical r
 * The presence / absence of one or more preferences
 * The desired or undesired value(s) of one or more preferences
 
+## Target Keys
+
+With either `pfm_conditionals` or `pfm_exclude`, there is always a `pfm_target` which identifies the key that the rule should be linked to. Typically, this is simply the same `pfm_name` value as the preference key to be linked. However, this is *NOT* the case for preferences that live within dictionaries.
+
+When a `pfm_target` is for a preference that lives within a dictionary, both the dictionary *and* the preference key name need to be identified. This is accomplished by entering the following for `pfm_target`:
+
+`<dictionary_pfm_name>.<preference_key_pfm_name>`
+
+For example, when a targeting a preference key of `Action` within `pfm_subkeys` of a dictionary with a `pfm_name` of `OnDemandRules`, the resulting XML for the rule is:
+```
+<key>pfm_target</key>
+<string>OnDemandRules.Action</string>
+```
+
 ## Conditionals
 
 The `pfm_conditionals` key allows you to define values that when met will forcibly add other preferences to your payload.
