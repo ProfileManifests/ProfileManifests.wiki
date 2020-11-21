@@ -12,6 +12,7 @@
 * [Contribute to an Existing Manifest](https://github.com/ProfileCreator/ProfileManifests/wiki/Contribute-to-an-Existing-Manifest)
 * [Manifest Updates](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Updates)
 * [Related Manifests](https://github.com/ProfileCreator/ProfileManifests/wiki/Related-Manifests)
+* [Updating Chrome, Brave, & Edge](https://github.com/ProfileCreator/ProfileManifests/wiki/Updating-Chromium-Manifests)
 
 ### Reference
 * [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format)
