@@ -18,7 +18,7 @@ The .plist is formatted in the following way:
 - Dictionaries within the top level array key define the settings for each Brave-specific preference.
 - Keys & values within each dictionary mirror the formatting of any other preference.
 
-If a preference is included in the `com.brave.Browser-specific.plist` which *also* exists in the Chrome manifest, 
+If a preference is included in the `com.brave.Browser-specific.plist` which *also* exists in the Chrome manifest, it will be duplicated and not overwritten.
 
 ### Using ChromeToBrave.py
 
@@ -33,3 +33,8 @@ Work in progress...
 Edge is a different beast compared to Brave, as Microsoft has many preference keys which are shared with Chrome, but are named differently.  For example, Chrome uses the term "Bookmarks" to define saved sites whereas Microsoft uses "Favorites".
 
 Additionally, Microsoft has a number of unique preferences that do not exist in Chrome, as well as a number that exist in Chrome which are not present in Edge.
+
+## To Do
+
+- Add check for duplicate preferences such that those that existing in the -specific.plist which also exist in Chrome are overwritten by the -specific.plist.  Currently this causes the preference to be duplicated.
+- Add ChromeToEdge.py
