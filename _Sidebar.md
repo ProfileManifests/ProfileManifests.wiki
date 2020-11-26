@@ -25,5 +25,6 @@
    * [TextField](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-TextField)
    * [PopUp Button](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-PopUp-Button)
    * [Checkbox](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-Checkbox)
+   * [Dropdown](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-Dropdown)
    * [Radio Button](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-Radio-Button)
    * [TableView](https://github.com/ProfileCreator/ProfileManifests/wiki/PFC-TableView)
