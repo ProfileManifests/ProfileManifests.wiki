@@ -1,6 +1,6 @@
 ### Boolean
 
-To use a dropdown menu as input for a boolean value, the payload key dictionary must have the following settings:
+To use a dropdown menu as input for a boolean key value, the payload key dictionary must have the following settings:
 
 * `pfm_type` = `boolean`
 * `pfm_range_list` - array with the two boolean options:
