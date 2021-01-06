@@ -22,10 +22,10 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_exclude`           |Array of Dictionaries|False|True|Indicates the conditions whether this key should be included in the payload.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions).|
 |`pfm_format`            |String|False|True|A regular expression that the value must match.|
 |`pfm_format_version`    |Integer|Required|False|The preference manifest format version.|
-|`pfm_name`              |String|False|Required|The name of the key.|
+|`pfm_name`              |String|False|Required<sup>1</sup>|The name of the key.|
 |`pfm_repetition_max`    |Integer|False|True|The maximum number of items allowed in an array.|
 |`pfm_repetition_min`    |Integer|False|True|The minimum number of items allowed in an array.|
-|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary. ([2](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions#format-version-2))<br><li>`push` = The key is only required when installed via an MDM.|
+|`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary. ([Format 2](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions#format-version-2))<br><li>`push` = The key is only required when installed via an MDM.|
 |`pfm_required`          |Boolean|False|True|Indicates whether this key is required to be present in the payload. If set to `true` it's equal to `pfm_require=always`.|
 |`pfm_range_list`        |Array of Any|False|True|An array of legal values for this key.<br>**Important**: The array must be the same type as the key's `pfm_type`.|
 |`pfm_range_max`         |Integer or Float|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
@@ -35,6 +35,8 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_title`             |String|Required|True|The title of the key or payload.|
 |`pfm_type`              |String|False|Required|The data type of the value for this key.|
 |`pfm_version`           |Integer|Required|False|Version of the manifest file.|
+
+<sup>1</sup> Required on all keys except for keys which are immediate subkeys of an array.
 
 ### Conditions
 
