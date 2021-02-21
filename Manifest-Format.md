@@ -72,7 +72,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_app_max`         |String|False|True|The last version of the Application that supported the key or payload.|
 |`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.|
 |`pfm_app_url`         |String|True|False|URL to the Application homepage.|
-|`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key.|
+|`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key. [More info](#pfm_default_copy).|
 |`pfm_date_allow_past` |Boolean|False|True|_ProfileCreator_: If set to true this key will allow the date picker to select dates in the past.|
 |`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
 |`pfm_description_extended`|String|False|True|An extended and more descriptive text used to for example clarify ambiguous behaviour or add more context.|
@@ -258,6 +258,14 @@ The `pfm_target_conditions` array of dictionaries is extended with the following
     </dict>
 </array>
 ```
+
+## More Info About Manifest Preferences
+
+### pfm_default_copy
+
+This key was added to support copying a value from a key in another payload. This is most helpful & applicable with keys in payloads which depend on unique identifiers (UUIDs) for identity and certificate payloads.
+
+This was introduced in the Mail and Exchange payloads such that when an identification payload is added to a profile which already has an Exchange or Mail payload the necessary UUID value is automatically copied.
 
 ## Table Reference Guide
 
