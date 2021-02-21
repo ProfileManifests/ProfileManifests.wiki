@@ -5,6 +5,7 @@
 * [Extended Manifest Format](#extended-manifest-format)
   * [Extended Conditions](#extended-conditions)
 * [Example Conditions & Exclusions](#example-conditions--exclusions)
+* [More Info About Manifest Preferences](#more-info-about-manifest-preferences)
 * [Table Reference Guide](#table-reference-guide)
 
 ## Manifest Format
