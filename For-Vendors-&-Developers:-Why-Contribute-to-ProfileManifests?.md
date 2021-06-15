@@ -1,6 +1,6 @@
 ## Welcome Vendors & Developers!
 
-If you're a software vendor or a developer and reading this, welcome! We're glad you're here :)
+If you're a software vendor or a developer reading this, welcome! We're glad you're here :)
 
 This page is meant to give you a short introduction to ProfileManifests, why it exists, why it's important, and why if your software supports managed preferences you should contribute to this project.
 
