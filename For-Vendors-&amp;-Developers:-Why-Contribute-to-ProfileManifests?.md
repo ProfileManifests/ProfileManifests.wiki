@@ -25,11 +25,15 @@ ProfileManifests is the framework that powers easy-to-use apps for building conf
 
 Apple administrators rely on these apps to build the configuration profiles which manage the preferences that ensure their organization's Apple devices are properly managed and configured. ProfileManifests maintains up-to-date preferences for nearly 50 third-party Mac apps, not including all the native Apple payloads, preferences, and apps. [Checkout the full list of supported software & preferences, here.](https://github.com/ProfileCreator/ProfileCreator/wiki/Supported-Payloads)
 
-What was a large, disparate collection of preferences has been distilled by members of the community into a single place where the work of a few can be used and implemented by many.
+What was a large, disparate collection of preferences has been distilled by members of the community into a single place where all Apple administrators can benefit. So important is the work of ProfileManifests that the MacAdmins Slack #profilecreator channel boasts over 1400 members!
 
 ## Why Contribute to ProfileManifests?
 
-### 1) 
+### 1) Help admins manage your (awesome!) software
+
+### 2) Convert documentation into 
+
+### 3) Join a community of admins who genuinely care about your software
 
 ## Want to Get Involved?
 
