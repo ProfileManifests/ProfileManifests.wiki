@@ -1,5 +1,5 @@
 * [Manifest Collision](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Collision)
-* [[For Vendors & Developers: Why Contribute to ProfileManifests?]]
+* [For Vendors & Developers: Why Contribute to ProfileManifests?](https://github.com/ProfileCreator/ProfileManifests/wiki/For-Vendors-&-Developers:-Why-Contribute-to-ProfileManifests%3F)
 
 ### Creating Manifests
 * [Getting Started](https://github.com/ProfileCreator/ProfileManifests/wiki/Getting-Started)
