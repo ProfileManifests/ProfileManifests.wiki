@@ -1,3 +1,4 @@
+## What is a profile manifest?
 A profile manifest is a configuration file that describes the available keys, their types, and different restrictions they must conform to for a specific preference domain.
 
 There are two levels of configuration in a profile manifest:
@@ -17,15 +18,15 @@ The key level are all settings in the `pfm_subkeys` array that must exist at the
 
 ### Key Reference
 
-All available keys used to configure payload manifests are described on the [Manifest Format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page.
+All available keys used to configure payload manifests are described on the [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format) page.
 
-# Creating an application manifest
+## How to create a profile manifest
 
 ### 1. Download the manifest template
 
 Start by downloading the manifest template that includes all required keys for a valid manifest:
 
-[Manifest Template Link](https://github.com/erikberglund/ProfileManifests/blob/master/ManifestExamples/com.github.profilecreator.exampleApplication.plist)
+[Manifest Template Link](https://github.com/ProfileCreator/ProfileManifests/blob/master/ManifestExamples/com.github.profilecreator.exampleApplication.plist)
 
 Name your manifest with the domain you are working with and place it in this folder:
 
@@ -51,7 +52,7 @@ Verify that you see a payload without an icon called "Example Application".
 
 ### 4. Edit the manifest root keys
 
-Open the manifest in your favorite text editor, preferably with support for XML highlighting like [TextMate](https://macromates.com), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
+Open the manifest in your favorite text editor, preferably with support for XML highlighting like [VSCodium](https://github.com/VSCodium/vscodium), [Atom](https://atom.io) or [BBEdit](https://www.barebones.com/products/bbedit/) to name a few.
 
 The root of the manifest means all keys contained within the first `<dict>` tag except the `pfm_subkeys` key.
 
@@ -66,7 +67,7 @@ The following keys are **required** at the root of the manifest for it to be loa
 * `pfm_version`
 * `pfm_subkeys`
 
-You can read more about each key on the [manifest format](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format) page, or in the comments in the manifest template.
+You can read more about each key on the [manifest format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format) page, or in the comments in the manifest template.
 
 Update each key with the values for your payload, following the comments in the manifest template.
 
@@ -104,3 +105,6 @@ The developer menu also holds another menu item called "Show Payload Manifest" t
 That can be used to verify your changes made it to the app, or if you want to look at how a key in another payload was defined.
 
 How to create more complex rules and nested keys is not covered in this getting started guide. That will be added later to the wiki.
+
+## Need additional help?
+If you have questions or need any help whatsoever in contributing to this repository, join the [#profilemanifests](https://macadmins.slack.com/messages/profilemanifests) channel in the [MacAdmins Slack](https://www.macadmins.org/).
