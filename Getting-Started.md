@@ -96,7 +96,7 @@ You should remove all example keys in your final manifest, but during the develo
 
 ### 6. Install & Enable pre-commit
 
-Pre-commit is an easy way of catching common errors and helping to ensure standardization within a code project. Whether or not you a regular open source contributor, this is really important in this project for ensuring we don't inadvertently break things.
+Pre-commit is an easy way of catching common errors and helping to ensure standardization within a code project. Whether or not you are a regular open source contributor, installing this is really important in this project for ensuring we don't inadvertently break things.
 
 1. [Install pre-commit](https://pre-commit.com/#install) via your preferred method.
 2. Once, installed open a Terminal window and navigate to your ProfileManifests fork.
