@@ -94,7 +94,15 @@ In the manifest template you downloaded there are a number of example keys to sh
 
 You should remove all example keys in your final manifest, but during the development you can use them as a base to understand how to configure the keys you want.
 
-### 6. Development Cycle
+### 6. Install & Enable pre-commit
+
+Pre-commit is an easy way of catching common errors and helping to ensure standardization within a code project. Whether or not you a regular open source contributor, this is really important in this project for ensuring we don't inadvertently break things.
+
+1. [Install pre-commit](https://pre-commit.com/#install) via your preferred method.
+2. Once, installed open a Terminal window and navigate to your ProfileManifests fork.
+3. Enable pre-commit by running: `pre-commit install`.
+
+### 7. Development Cycle
 
 Whenever you make changes to the manifest plist, you can use the developer menu you enabled to reload the manifests to show your changes.
 
