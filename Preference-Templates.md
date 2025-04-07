@@ -558,8 +558,6 @@ More detailed info can be found on [this wiki page](https://github.com/ProfileCr
 	<key>pfm_subkeys</key>
 	<array>
 		<dict>
-			<key>pfm_hidden</key>
-			<string>container</string>
 			<key>pfm_subkeys</key>
 			<array>
 				<dict>
