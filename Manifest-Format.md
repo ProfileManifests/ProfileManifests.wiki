@@ -29,8 +29,8 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_require`           |String|False|True|Indicates whether this key is required to be present in the payload. <br><br>Supported values:<br><li>`always` = The key is always required<br><li>`always-nested` = The key is always required even if it is in a nested dictionary. ([Format 2](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format-Versions#format-version-2))<br><li>`push` = The key is only required when installed via an MDM.|
 |`pfm_required`          |Boolean|False|True|Indicates whether this key is required to be present in the payload. If set to `true` it's equal to `pfm_require=always`.|
 |`pfm_range_list`        |Array of Any|False|True|An array of legal values for this key.<br>**Important**: The array must be the same type as the key's `pfm_type`.|
-|`pfm_range_max`         |Integer or Float|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
-|`pfm_range_min`         |Integer or Float|False|True|The minimum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_range_max`         |Integer or Real|False|True|The maximum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_range_min`         |Integer or Real|False|True|The minimum value for this key.<br>**Important**: Must be the same type as the key's `pfm_type`.|
 |`pfm_subkeys`           |Array of Dictionaries|True|True|This key describes keys nested under the current key.|
 |`pfm_targets`           |Array of Strings|True|True|The scope where the key or payload is valid.<br><br>Supported values:<br><li>`user`<br><li>`user-managed`<br><li>`system`<br><li>`system-managed`. <br><br>Default value is: `user`.|
 |`pfm_title`             |String|Required|True|The title of the key or payload.|
@@ -108,7 +108,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_unique`           |Boolean|Required|False|Indicates if multiple payloads of this type can be installed on a device. `true` = one payload; `false` = multiple payloads|
 |`pfm_user_approved`    |Boolean|True|True|Requires the device to be user approved, or enrolled using DEP for this key or payload to work.|
 |`pfm_value_copy`       |String|False|True|KeyPath to another key which value to copy as the value for this key.<br><br>_ProfileCreator_: This will disable user input for this key.|
-|`pfm_value_decimal_places`    |Integer|False|True|Only available for `pfm_type`: `float`.<br><br>Number of decimal places to be used when setting and exporting the value.|
+|`pfm_value_decimal_places`    |Integer|False|True|Only available for `pfm_type`: `real`.<br><br>Number of decimal places to be used when setting and exporting the value.|
 |`pfm_value_inverted`    |Boolean|False|True|Only available for `pfm_type`: `boolean`.<br><br>Indicates that the user entered value should be inverted. <br><br>This key is used when the `pfm_title` or `pfm_description` is worded in such a way that the value must be inverted to work as expected for the key.|
 |`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
 |`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
