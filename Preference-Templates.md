@@ -19,7 +19,7 @@ Below are a number of examples of common and more complex preference formats whi
   * [Integer with Placeholder](#integer-with-placeholder)
   * [Integer Dropdown List](#integer-dropdown-list)
   * [Integer with User-Friendly Dropdown List](#integer-with-user-friendly-dropdown-list)
-* [Real / Floating Point](#real--floating-point)
+* [Real (Floating Point)](#real--floating-point)
   * [Real Textbox](#real-textbox) (default)
   * [Real Textbox with Decimal Places](#real-textbox-with-decimal-places)
   * [Real Textbox with Range](#real-textbox-with-range)
@@ -378,9 +378,9 @@ Rather than display the integer options themselves, display text corresponding t
 
 [Back to top](#index)
 
-## Real / Floating Point
+## Real (Floating Point)
 
-Preferences for real / floating point values can have a `pfm_type` of either `real` OR `float`.
+Preferences for real (floating point) values can have a `pfm_type` of `real`.
 
 ### Real Textbox
 
