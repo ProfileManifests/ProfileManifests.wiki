@@ -31,7 +31,7 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 - Within the ProfileManifests.framework built in the ProfileCreator app.
   - These versions are in binary format
-- In `~/Library/Application Support/ProfilePayloads`
+- In `~/Library/Containers/com.github.ProfileCreator/Data/Library/Application Support/ProfilePayloads`
   - These versions are in xml format
 
 7. Navigate to your local fork of the ProfileManifests repo and find the applicable manifest file.
