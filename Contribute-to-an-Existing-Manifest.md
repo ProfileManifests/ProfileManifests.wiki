@@ -36,7 +36,7 @@ Note that manifests are located in & can be loaded from 2 different places:
 
 7. Navigate to your local fork of the ProfileManifests repo and find the applicable manifest file.
 > You can more easily determine the name of this file by accessing the desired payload in ProfileCreator and clicking on the name at the top.
-8. Make a copy of the manifest in `~/Library/Application Support/ProfilePayloads` within the same manifests folder.  This is the copy you'll work from.
+8. Make a copy of the manifest in `~/Library/Containers/com.github.ProfileCreator/Data/Library/Application Support/ProfilePayloads` within the same manifests folder.  This is the copy you'll work from.
 
 ### 4) Make Changes
 
