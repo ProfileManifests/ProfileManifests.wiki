@@ -31,7 +31,7 @@ Start by downloading the manifest template that includes all required keys for a
 Name your manifest with the domain you are working with and place it in this folder:
 
 ```shell
-~/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications
+~/Library/Containers/ProfileCreator/Data/Library/Application Support/ProfilePayloads/Manifests/ManagedPreferencesApplications
 ```
 
 ### 2. Enable the Developer Menu
