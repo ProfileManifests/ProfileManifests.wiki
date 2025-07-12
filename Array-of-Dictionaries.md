@@ -58,7 +58,7 @@ An example of this format is below.
 							<key>pfm_type</key>
 							<string>string</string>
 						</dict>
-					<dict>
+					</array>
 					<key>pfm_type</key>
 					<string>dictionary</string>
 				</dict>
