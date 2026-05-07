@@ -25,6 +25,9 @@ The `pfm_conditionals` key allows you to define values that when met will forcib
 
 Whereas when a preference is added by clicking the adjacent + symbol and can be removed again by clicking the x symbol, when a preference is added that references others within `pfm_conditionals` these other preferences are added automatically and cannot be removed individually.  Only the preference which triggers the conditional rule(s) can remove other preferences added in this manner.
 
+> [!IMPORTANT]
+> Every dict inside `pfm_conditionals` must include `pfm_require`. Without it, the conditional does nothing.
+
 ## Exclusions
 
 The `pfm_exclude` key allows you to define rules that will present warning(s) with the preferences and/or values that are causing the exclusion rule(s) to be met. If the payload is exported and the exclusion(s) are left unresolved, the offending preference(s) will be forcibly excluded from the created profile.
