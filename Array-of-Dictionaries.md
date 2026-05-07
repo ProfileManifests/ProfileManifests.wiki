@@ -3,8 +3,9 @@ Preferences that involve an `array of dictionaries` require a specific format in
 There are several important components to making this display properly:
 
 1. The base preference has a `pfm_type` of **`array`**
-2. The base preference has a single subkey with a `pfm_type` of **`dictionary`**. A `pfm_name` key is optional
+2. The base preference has a single subkey with a `pfm_type` of **`dictionary`**. A `pfm_name` key is optional on this wrapper dict
 3. All preferences are subkeys of the single dictionary subkey
+4. Each item subkey **must** include a `pfm_name`. By convention, append `Item` to the parent key name (e.g. a parent key named `ServerList` uses `ServerListItem` for its item subkeys)
 
 Note: when a subkey of the dictionary is itself also a dictionary, it must have a `pfm_hidden` key with a value of **`container`** for proper display in ProfileCreator.
 
