@@ -34,7 +34,7 @@ The `pfm_exclude` key allows you to define rules that will present warning(s) wi
 
 ## Format
 
-The format for both conditionals and exclusions are nearly identical.  See [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#conditions) for options & details and the [Example Conditions](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#example-conditions--exclusions)
+The format for conditionals and exclusions is nearly identical, with one key difference: `pfm_conditionals` dicts require a `pfm_require` sibling; `pfm_exclude` dicts do not. See [Manifest Format](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#conditions) for full options and the [Example Conditions](https://github.com/ProfileCreator/ProfileManifests/wiki/Manifest-Format#example-conditions--exclusions).
 
 ## Logical AND, not OR
 
