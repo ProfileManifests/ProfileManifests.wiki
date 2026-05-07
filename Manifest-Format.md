@@ -46,7 +46,7 @@ The `pfm_conditionals` key must contain a dictionary with the following key-valu
 | Key                    | Type             | Required | Description |
 |------------------------|------------------|----------|-------------|
 |`pfm_target_conditions` |Array of Dictionaries|True|Specifies conditions that this key has a dependency with.|
-|`pfm_require`           |String|False|Specifies how the key will be required if the conditions are met. Supported values: `always` or `push`.|
+|`pfm_require`           |String|False|Specifies how the key will be required if the conditions are met. Supported values: `always` or `push`. **If omitted, the conditional has no effect.**|
 
 The `pfm_target_conditions` key must contain an array of dictionaries with the following key-value pairs:
 
