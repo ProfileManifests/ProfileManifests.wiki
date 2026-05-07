@@ -40,6 +40,19 @@ The format for conditionals and exclusions is nearly identical, with one key dif
 
 In both cases, conditional and exclusion rules are *additive*.  This means that when one or more rules are added to the same `pfm_conditionals` or `pfm_exclude` array of dictionaries, **all** rules must be satisfied.  You cannot, for example, have a preference be excluded based on the absence of one preference OR the value of another.
 
+To express OR logic, use multiple separate dicts in the outer `pfm_conditionals` or `pfm_exclude` array (not inside the same `pfm_target_conditions` array). Each dict is evaluated independently, and if any one is satisfied the rule fires.
+
+## Matching values: `pfm_range_list` vs `pfm_contains_any`
+
+When writing target conditions, use the right key depending on what type of key you are evaluating:
+
+| Target key type | Use |
+|---|---|
+| Scalar or boolean | `pfm_range_list` / `pfm_n_range_list` |
+| Array | `pfm_contains_any` / `pfm_n_contains_any` |
+
+`pfm_present: true` is redundant when `pfm_range_list` already constrains the value — omit it. Use `pfm_present: false` only when you need to test that a key is entirely absent from the payload.
+
 ## Limitations
 
 There are some complex preference behaviors that simply aren't possible to replicate with `pfm_conditionals` and `pfm_exclude`.
