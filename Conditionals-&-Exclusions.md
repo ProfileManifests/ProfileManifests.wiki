@@ -75,6 +75,6 @@ The dot (`.`) in `pfm_target` is interpreted as a KVC path separator (e.g., `Dic
 
 There are some complex preference behaviors that simply aren't possible to replicate with `pfm_conditionals` and `pfm_exclude`.
 
-If you run into a roadblock, reach out in the #profilecreator MacAdmins Slack channel.
+If you run into a roadblock, reach out in the [#profilemanifests](https://macadmins.slack.com/archives/CH9LT65U6) MacAdmins Slack channel.
 
 In some cases, you may be able to only partially accomplish the desired behavior and will need to illustrate the rest in the `pfm_description`.
