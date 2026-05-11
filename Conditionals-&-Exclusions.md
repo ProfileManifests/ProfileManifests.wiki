@@ -53,6 +53,24 @@ When writing target conditions, use the right key depending on what type of key 
 
 `pfm_present: true` is redundant when `pfm_range_list` already constrains the value — omit it. Use `pfm_present: false` only when you need to test that a key is entirely absent from the payload.
 
+## Additional Guidance
+
+### Prefer `pfm_n_range_list` for desired-value conditions
+
+When a condition should fire for a specific target value, prefer `pfm_n_range_list` (listing the values that should *not* trigger the condition) over `pfm_range_list` (listing all other possible values). This is more robust when new values are added to the target key in the future.
+
+### Requirement vs. default
+
+Do not combine `pfm_require` (or a requirement conditional) with `pfm_default` on the same key. If a key has a default value, requiring it is contradictory — the profile editor will always supply the default.
+
+### Null / unset target values
+
+When writing exclusion conditions that check for a specific target value, remember that the target key may have no value at all (null / unset). A condition using `pfm_range_list` to match a specific value will not fire when the target is absent. Use `pfm_n_range_list` to match the desired value instead, which correctly handles null targets.
+
+### KVC path separator limitation
+
+The dot (`.`) in `pfm_target` is interpreted as a KVC path separator (e.g., `DictName.KeyName`). If a key's actual `pfm_name` contains a period, conditions targeting it will fail because the profile editor will split on the dot and look for a nested path that doesn't exist. There is currently no workaround for this.
+
 ## Limitations
 
 There are some complex preference behaviors that simply aren't possible to replicate with `pfm_conditionals` and `pfm_exclude`.
