@@ -70,3 +70,20 @@ Once your changes have been reviewed & your PR is accepted, you can safely delet
 Should you want to continue contributing, as additional changes are made to the project by other contributors, your fork will no longer be in sync with the master branch of ProfileManifests.  Before you can make any additional changes, make sure to [complete these steps](https://help.github.com/en/articles/syncing-a-fork) to sync your fork.
 
 Alternatively, there is a 'Fetch upstream' button that you can click right from your fork in Github.
+
+### Tips Before Submitting
+
+Before opening your PR, review the following common issues:
+
+- [ ] **`pfm_last_modified`** is updated to today's date (ISO 8601 format).
+- [ ] **`pfm_version`** is bumped if (and only if) subkeys were added or removed. Do **not** bump it for description edits, format fixes, or default corrections.
+- [ ] **`pfm_app_min`** is set on all new keys to indicate which app version introduced them.
+- [ ] **`pfm_app_url`** points to the app's marketing/homepage URL, not a download link. If copied from the manifest template, make sure it has been updated.
+- [ ] **`pfm_documentation_url`** points to the vendor's configuration documentation. If copied from the manifest template, make sure it has been updated.
+- [ ] **`pfm_default`** values are only set when the app's source or documentation confirms a real default. Use `pfm_value_placeholder` instead for example or template values (e.g., `domain.example.com`).
+- [ ] **`pfm_range_list_titles`** entries are human-readable labels, not the raw values themselves.
+- [ ] **Titles** use proper capitalization (e.g., "URL" not "Url") and are descriptive (e.g., "Disable HTTP/2 on Network Requests" not "Network Disable Http2").
+- [ ] **Plist formatting** is standardized by running `plutil -convert xml1 <file>`.
+- [ ] **Index files** (`Icons/index`, `Manifests/index`) are not included in the PR — they are auto-generated on merge.
+- [ ] If a **bundle ID changed**, the old manifest is preserved alongside the new one so that existing profiles remain loadable.
+- [ ] If the manifest has grown large, consider using [Segmented Controls](https://github.com/ProfileManifests/ProfileManifests/wiki/Segmented-Controls) to organize keys into groups.
