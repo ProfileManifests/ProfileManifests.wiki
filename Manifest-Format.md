@@ -17,7 +17,7 @@ The following keys from the Preference Manifest format are used for the payload 
 | Key                    | Type             | Payload | Key  | Description |
 |------------------------|------------------|---------|------|-------------|
 |`pfm_conditionals`      |Array of Dictionaries|False|True|Indicates the conditions whether this key should be required.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions).|
-|`pfm_default`           |Any|False|True|The key's default value.<br>**Important**: Must be the same type as the key's `pfm_type`.|
+|`pfm_default`           |Any|False|True|The key's default value.<br>**Important**: Must be the same type as the key's `pfm_type`.<br>Only set this when the app's source or documentation confirms an actual default. For example or template values, use `pfm_value_placeholder` instead. Do not combine with `pfm_require` — a required key with a default is contradictory.|
 |`pfm_description`       |String|Required|True|Description of the key or payload.|
 |`pfm_domain`            |String|Required|False|Domain of the payload, will be set as the `PayloadType`.|
 |`pfm_exclude`           |Array of Dictionaries|False|True|Indicates the conditions whether this key should be included in the payload.<br>See: [Conditions](https://github.com/erikberglund/ProfileManifests/wiki/Manifest-Format/#conditions).|
@@ -35,7 +35,7 @@ The following keys from the Preference Manifest format are used for the payload 
 |`pfm_targets`           |Array of Strings|True|True|The scope where the key or payload is valid.<br><br>Supported values:<br><li>`user`<br><li>`user-managed`<br><li>`system`<br><li>`system-managed`. <br><br>Default value is: `user`.|
 |`pfm_title`             |String|Required|True|The title of the key or payload.|
 |`pfm_type`              |String|False|Required|The data type of the value for this key.|
-|`pfm_version`           |Integer|Required|False|Version of the manifest file.|
+|`pfm_version`           |Integer|Required|False|Version of the manifest file. Bump only when subkeys are added or removed — not for description edits, format fixes, or default corrections.|
 
 <sup>1</sup> Required on all keys except for keys which are immediate subkeys of an array.
 
@@ -71,8 +71,8 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_allowed_file_types`|Array of Strings|False|True|File extensions or UTIs allowed when using a file as value for a `Data` key.|
 |`pfm_app_deprecated`  |String|False|True|Version of the Application that started deprecating the key or payload.|
 |`pfm_app_max`         |String|False|True|The last version of the Application that supported the key or payload.|
-|`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.|
-|`pfm_app_url`         |String|True|False|URL to the Application homepage.|
+|`pfm_app_min`         |String|False|True|Version of the Application that started supporting the key or payload.<br>**Should be set on all new keys** when they were introduced in a version newer than the app's initial release.|
+|`pfm_app_url`         |String|True|False|URL to the Application's marketing/homepage. Do not use a download link.|
 |`pfm_default_copy`    |String|False|True|KeyPath to another key which value to copy as the default for this key. [More info](#pfm_default_copy).|
 |`pfm_date_allow_past` |Boolean|False|True|_ProfileCreator_: If set to true this key will allow the date picker to select dates in the past.|
 |`pfm_date_style`      |String|False|True|_ProfileCreator_: This key can be used to alter the style of the date picker.<br>Supported values: `dateAndTime` or `time`.<br><br>If no value is set, `dateAndTime` is used.|
@@ -95,7 +95,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_n_platforms`      |Array of Strings|False|True|Platforms that don't support the key or payload.|
 |`pfm_platforms`        |Array of Strings|Required|True|Platforms that support the key or payload.|
 |`pfm_range_list_allow_custom_value `|Boolean|False|True|_ProfileCreator:_ Will allow the user to either select  a value from a popUp list or enter a custom value.<br><br>_Note: This key is ignored if `pfm_type_input`is set._|
-|`pfm_range_list_titles`|Array of Strings|False|True|Titles matching the values in the `pfm_range_list` key.<br><br>**Important**: If this key is used together with `pfm_range_list` it must contain equal number of items.<br><br>_ProfileCreator_: This key can be used to show a radio button to represent a boolean value if the following is true:<br><br><li>The key `pfm_type` is set to `boolean`<br><li>No `pfm_range_list` is set.<br><li>This key contains exactly 2 values.|
+|`pfm_range_list_titles`|Array of Strings|False|True|Titles matching the values in the `pfm_range_list` key. Titles should be human-readable labels, not the raw values themselves.<br><br>**Important**: If this key is used together with `pfm_range_list` it must contain equal number of items.<br><br>_ProfileCreator_: This key can be used to show a radio button to represent a boolean value if the following is true:<br><br><li>The key `pfm_type` is set to `boolean`<br><li>No `pfm_range_list` is set.<br><li>This key contains exactly 2 values.|
 |`pfm_segments`         |Dictionary|False|True|_ProfileCreator_: This key can be used show a segmented control.<br><br><li> The keys in the dictionary will be set as the segment titles.<br><li> The value is an array of strings where each string is the KeyPath for each key to show under the selected segment.|
 |`pfm_sensitive`        |Boolean|False|True|Indication that the value for this key might be sensitive and that encrypting the profile might be neccessary to protect the value.|
 |`pfm_subdomain`        |String|True|False|Identifier used to allow a payload domain (`pfm_domain`) to be split in multiple files.<br><br>If this is not set, multiple files with the same domain will be read as duplicates and overwrite each other.<br><br>Useful for domains that have multiple uses like `com.apple.MCX` and `.GlobalPreferences`.  See [Subdomains](https://github.com/erikberglund/ProfileManifests/wiki/Subdomains).|
@@ -112,7 +112,7 @@ The following keys are used to extend the manifest format to describe settings a
 |`pfm_value_inverted`    |Boolean|False|True|Only available for `pfm_type`: `boolean`.<br><br>Indicates that the user entered value should be inverted. <br><br>This key is used when the `pfm_title` or `pfm_description` is worded in such a way that the value must be inverted to work as expected for the key.|
 |`pfm_value_import_processor`|String|False|True|_ProfileCreator_: Name of the [value import processor]() to use when converting an item dropped on the cellview to valid settings.<br><br>_Note: This enables drag n drop for cellviews that doesn't normally use it._<br><br>See also: `pfm_allowed_file_types`|
 |`pfm_value_info_processor`|String|False|True|_ProfileCreator_: Name of the [value info processor]() to use when displaying the information for a `Data` value.|
-|`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value. If `pfm_default` is used for a preference, this will override any value supplied by `pfm_value_placeholder`. As such, this key should only be used when a `pfm_default` value is not defined.|
+|`pfm_value_placeholder`|Any|False|True|Placeholder value for the key. Placeholder value is never included in the exported payload, it's only used to show an example value. **Use this instead of `pfm_default`** for example or template values (e.g., `domain.example.com`) where the app does not define an actual default. If `pfm_default` is used for a preference, this will override any value supplied by `pfm_value_placeholder`. As such, this key should only be used when a `pfm_default` value is not defined.|
 |`pfm_value_processor`  |String|False|True|_ProfileCreator_: Name of the [value processor]() to use when converting a user entered value to the exported value.|
 |`pfm_value_unique`     |Boolean|False|True|_ProfileCreator_: When used in a payload subkey that has `pfm_type` or `pfm_type_input` set to `array`, the items in the array must be unique. This key should be used as part of the `pfm_subkeys`, not the array preference itself.|
 |`pfm_value_unit`       |String|False|True|Unit that the value represents. Example: milliseconds, hours, characters etc.|
